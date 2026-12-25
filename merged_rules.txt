@@ -47,7 +47,7 @@
 # Expires: 1 hour
 # Repo URL: https://github.com/zimoadmin/adgrule
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - all.txt
-# Update time: 2026-12-25 10:48:09
+# Update time: 2026-12-25 17:35:15
 # 免责声明，维护不易，有问题联系，Q2114408211
 # 每小时同步一次、如有误杀、请手动解除
 ### Donate: https://github.com/sponsors/crazy-max ; https://www.paypal.me/crazyws
@@ -15995,8 +15995,10 @@ $popup,third-party,domain=sbplay2.xyz,badfilter
 $replace=/&&!.\.adShield\)/&&!1)/,document,domain=auto-swiat.pl|komputerswiat.pl|businessinsider.com.pl|fakt.pl|plejada.pl|medonet.pl|onet.pl
 $replace=/openNewTab\(".*?".{0\,10}\)/null/,document,subdocument,to=turbovidhls.com|trailerhg.xyz|turboplayers.xyz|javggvideo.xyz|turtleviplay.xyz|findjav.com|stbturbo.xyz|emturbovid.com|turbovid.vip
 $replace=/window\.location\.replace\(urlRandom\);//,document,domain=pelisplus-oficial.com|magnetdl.app|magnetdl.co
+$script,1p,replace=/(?<=[;}])try\{(?=(?:(?!try\{).){0,500}?'c'\+Math\['random'\]\(\)\['toString'\]\()/return;try{/gs,domain=srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 $script,1p,replace=/JSON\.parse\(decodeURIComponent\([\w\x24]+\)\)(?=,[\w\x24]+=[\w\x24]+,[\w\x24]+=[\w\x24]+\.currentScript\b)/[]/,domain=intercelestial.com|pahe.plus
 $script,1p,replace=/^.{1,3}function.*window.document.{1,4}\s*$//s,domain=intercelestial.com|pahe.plus
+$script,1p,replace=/try\{\w+\(\);\}(?=catch\(\w+\)\{try\{\w+\[\w+\]=\{'stage':'error')/try{}/g,domain=srnky.com|clksz.com|aii.sh|lnbzi.com|tpi.li|oii.la
 $script,domain=zdnet.fr,3p
 $script,redirect-rule=noopjs,domain=173.249.8.3
 $script,redirect-rule=noopjs,domain=7tv.app
@@ -62116,6 +62118,7 @@ appleware.dev#%#//scriptlet('prevent-setTimeout', '.offsetHeight')
 appleworld.pl##a[href*="/aff_c?offer_id="] > img
 appleworld.pl##a[href^="https://clk.tradedoubler.com/click?"]
 appleworld.today###block-26
+appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,greekreporter.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
 appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
 applica.info##div[class*="sp-ad-"]
 applion.jp##div[style="display: block; height: 50px; text-align: center; margin: 5px 0px;"]
@@ -65364,6 +65367,10 @@ blockchair.com##div[class*="top-buttons-"]
 blockchair.com#?##page-right-block > .fd-col.jc-start:has(a[href="/advertise"])
 blockchair.com#?#.fs-sm.flow:contains(Sponsored)
 blockchair.com#?#.fs-sm.flow:has-text(Sponsored)
+blockchair.com#?#.justify-items-start.flex-col:contains(Sponsored)
+blockchair.com#?#.justify-items-start.flex-col:has-text(Sponsored)
+blockchair.com#?#.mt-md.flow-gap-xs:contains(Sponsored)
+blockchair.com#?#.mt-md.flow-gap-xs:has-text(Sponsored)
 blocket.se##.placement_panorama
 blocket.se##a[href^="https://wheelaway.se"][href*="campaign"]
 blocket.se##body > #index_panorama[style]
@@ -69067,6 +69074,7 @@ codingnepalweb.com#%#//scriptlet('prevent-fetch', 'pagead2.googlesyndication.com
 codingnepalweb.com#%#//scriptlet('trusted-set-attr', '.adsbygoogle', 'data-ad-status', 'unfilled')
 codziennypoznan.pl#@#img[width="600"][height="90"]
 coffeeordie.com##.BannerPromo-desktop
+coffeeordie.com##.builder-block > picture
 coffeeordie.com##div.HtmlModule > [href]
 cofp.ru##.admitad-checker-popup
 cogconnected.com##.double-mpu
@@ -78043,6 +78051,7 @@ freetutorials-us.com##.gad1
 freetutorials-us.com##.ultra-archive-grid
 freetutorialsdownload.online##.herald-sidebar > div[id^="ai_widget-"]
 freetutorialshub.com#?#.theiaStickySidebar > div[id^="custom_html-"]:has(.adsbygoogle)
+freetv.studio##.items-center.flex-col:has(> div > [rel~="sponsored"])
 freeupscmaterials.org##nav + .gb-container .gb-inside-container:has(.code-block > center > a[target="_blank"] > img)
 freeupscmaterials.org#@#.quads-location
 freeuseporn.com###floating-iframe-container
@@ -81256,6 +81265,7 @@ gtaforums.com##div[style^="text-align: center; margin: 0px 0px 10px;"]
 gtagarage.com##.ads-playwire-container-250h
 gtagarage.com##.loonybin td > div[style="height: 90px; text-align: center; margin: 10px 0px;"]
 gtagarage.com##div[class^="ads-playwire-container-"]
+gtahub.st##.gt-prose
 gtainside.com#?#.col-lg-4 > .bar_container > .bar_headline:contains(/^Advertising$/):upward(1)
 gtainside.com#?#.container > .col-sm-6:has(> .box_grey.ad)
 gtainside.com#?#.container > .row > .col-sm-6:has(> .box_grey.ad)
@@ -85633,6 +85643,8 @@ intercelestial.com,pahe.plus#%#(()=>{try{const p=/^https?:\/\/[^/]+\/[g-z][0-9a-
 intercelestial.com,pahe.plus#%#//scriptlet('trusted-create-element', 'html', 'script', '', '(()=>{try{const p=/^https?:\/\/[^/]+\/[g-z][0-9a-z_-]{11,12}\/[0-9a-f]{10}(\.js)?(\?|$)/,sa=Element.prototype.setAttribute;Element.prototype.setAttribute=function(n,v){try{if(String(n).toLowerCase()==="href"&&p.test(String(v)))return}catch(e){}return sa.call(this,n,v)};const hd=Object.getOwnPropertyDescriptor(HTMLAnchorElement.prototype,"href");if(hd&&hd.set)Object.defineProperty(HTMLAnchorElement.prototype,"href",{configurable:!0,get:hd.get,set(v){try{if(p.test(String(v)))return}catch(e){}return hd.set.call(this,v)}});const pd=Event.prototype.preventDefault;Event.prototype.preventDefault=function(){try{const a=this&&this.isTrusted&&this.target&&this.target.closest&&this.target.closest("a[href]");if(a){const h=(a.getAttribute("href")||"").trim().toLowerCase();if(h&&!/^(javascript:|data:|vbscript:)/.test(h))return}}catch(e){}return pd.call(this)}}catch(e){}})()')
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##* > style:first-child + template + style + div[style*="position"]
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##*:has(> style:first-child:has-text(all:initial))
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(aopr, CSSStyleRule.prototype.style)
+intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(aopw, CSSStyleRule.prototype.selectorText)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(aopw, document.adoptedStyleSheets)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(aost, Object.prototype.stage, /./)
 intercelestial.com,pahe.plus,srnky.com,clksz.com,aii.sh,lnbzi.com,tpi.li,oii.la##+js(trusted-prevent-dom-bypass, Element.prototype.after, Node.prototype.appendChild Element.prototype.prepend Element.prototype.append Node.prototype.insertBefore Element.prototype.after Element.prototype.before Function.prototype.toString fetch Object.getOwnPropertyDescriptor Object.prototype.hasOwnProperty Array.isArray Element.prototype.attachShadow)
@@ -92674,8 +92686,6 @@ marca.com#@#div[id^="div-gpt-ad-"]
 marca.com,forex-nawigator.biz,jakdojade.pl,metro.co.uk,pokeflix.tv,tabiris.com,4kwallpapers.com,phys.org,gadgetversus.com,guideoftheworld.com,wpteq.org,forocoches.com,0115765.com,graphicget.com,nichepcgamer.com,aquafora.nl,bestreamsports.org,free-play-mahjong.com,toramemoblog.com,plejada.pl,wiki3.jp,3dgifmaker.com,betaprofiles.com,tvonline123.com,sshkit.com,meneame.net,fakt.pl,eggnsemulator.com,nintendoswitchroms.net,tvn.pl,halkarz.com,businessinsider.com.pl,learn-japanese-adventure.com,thetvdb.com,aranzulla.it,drikpanchang.com,ettoday.net,smstome.com,tvp.info,medevel.com,abczdrowie.pl,tvn24.pl,nikkei225jp.com,apuntesdeingles.com,cnbeta.com.tw,lidovky.cz,gazeta.pl,animefillerlist.com,i.pl,interia.pl,japan.techinsight.jp,f1-gate.com,dailymail.co.uk#$#body div.fc-ab-root:not(#style_important) { display: none !important; }
 marca.com,forex-nawigator.biz,jakdojade.pl,metro.co.uk,pokeflix.tv,tabiris.com,4kwallpapers.com,phys.org,gadgetversus.com,guideoftheworld.com,wpteq.org,forocoches.com,0115765.com,graphicget.com,nichepcgamer.com,aquafora.nl,bestreamsports.org,free-play-mahjong.com,toramemoblog.com,plejada.pl,wiki3.jp,3dgifmaker.com,betaprofiles.com,tvonline123.com,sshkit.com,meneame.net,fakt.pl,eggnsemulator.com,nintendoswitchroms.net,tvn.pl,halkarz.com,businessinsider.com.pl,learn-japanese-adventure.com,thetvdb.com,aranzulla.it,drikpanchang.com,ettoday.net,smstome.com,tvp.info,medevel.com,abczdrowie.pl,tvn24.pl,nikkei225jp.com,apuntesdeingles.com,cnbeta.com.tw,lidovky.cz,gazeta.pl,animefillerlist.com,i.pl,interia.pl,japan.techinsight.jp,f1-gate.com,dailymail.co.uk#$#body { overflow: visible !important; }
 marcadores247.com##.es_top_banner
-marcellinaincucina.com,allkpop.com,fashionbeans.com,runnersblueprint.com,justsotasty.com,productivityspot.com,ratracerebellion.com,studyfinds.com,toyhabits.com,breaddad.com,babyledfeeding.com,redhousespice.com,thegirlinspired.com,cherryonmysundae.com,techjunkie.com,ootrandomizer.com,cookedandloved.com,gcaptain.com,insidethemagic.net,hungryenoughtoeatsix.com,healthyrecipesblogs.com,panlasangpinoy.com,esportstales.com,oilprice.com,stitchbyfay.com,riftdecks.com,cooktoria.com,guidingtech.com,411mania.com,wdio.com,kstp.com,kob.com,kaaltv.com,techwiser.com,osxdaily.com,cheerfulcook.com,nosidebar.com,theperfectloaf.com,gardenbetty.com,draftsim.com,itechguides.com,macobserver.com,rogerebert.com,mp1st.com,disneytouristblog.com,mtgdecks.net,farmersalmanac.com,thecookinchicks.com,bydeannyd.com,scam-detector.com,whattocooktoday.com,theforkedspoon.com,budgetbytes.com,fearlessdining.com,mamagourmand.com,rachaelsgoodeats.com,texanerin.com,thisvivaciouslife.com,letthemeatgfcake.com,bakerita.com,meaningfuleats.com,lazycatkitchen.com,chocolatecoveredkatie.com,thebigmansworld.com,sugarfreelondoner.com,electricteeth.com,ultrabookreview.com,glutenfreepalate.com,gadgetreview.com,fufuskitchen.com,awfulannouncing.com,biancazapatka.com,ladysavings.com,activewild.com,mexicoinmykitchen.com,naturallieplantbased.com,padresmission.com,mygluten-freekitchen.com,greatergood.com,alattefood.com,the5krunner.com,seasonedskilletblog.com,mealprepmanual.com,theeburgerdude.com,rainbowplantlife.com,myballard.com,joyusgarden.com,cakebycourtney.com,littlesweetbaker.com,lifestyleofafoodie.com,eatingonadime.com,bestfriendsforfrosting.com,cafedelites.com,thestayathomechef.com,bakerbynature.com,cookieandkate.com,modernhoney.com,prettysimplesweet.com,scientificallysweet.com,seededatthetable.com,courtneyssweets.com,biddytarot.com,sarahsvegankitchen.com,chunkbase.com,tacoma4g.com,mavericktruckclub.com,f150gen14.com,4runner6g.com,leafyplace.com,lfpress.com,almanac.com,wholesomeyum.com,wenthere8this.com,joyousapron.com,blesserhouse.com,czn.gg,starwarsunlimited.gg,playingmtg.com,nikke.gg,neverness.gg,bluearchive.gg,endfield.gg,cookierun.gg,dcworldscollide.gg,digimonzone.com,dragonball.gg,fabtcg.gg,lorcana.gg,marvelrivals.gg,marvelsnapzone.com,onepiece.gg,playingmtg.com,ptcgpocket.gg,riftbound.gg,shadowverse.gg,thebazaarzone.com,thecookingfoodie.com,freshbeanbakery.com,visualcapitalist.com,rdr2.org,kingshotcalculator.com,thebestideasforkids.com,elliott.org,damndelicious.net,dessertswithbenefits.com,cookingclassy.com,inkatrinaskitchen.com,creative-culinary.com,spatuladesserts.com,kitchennostalgia.com,cookincanuck.com,mykoreankitchen.com,vegrecipesofindia.com,spiceupthecurry.com,orchidbliss.com,feelgoodfoodie.net,deltiasgaming.com,broncosportforum.com,alldayidreamaboutfood.com,all-nationz.com,ontariofarmer.com,247wallst.com,notateslaapp.com,cybertruckownersclub.com,wnyt.com,epicgardening.com,davesgarden.com,savvygardening.com,lifeasastrawberry.com,cravingsofalunatic.com,olgasflavorfactory.com,tablefortwoblog.com,skinnytaste.com,louisianacookin.com,laurenfromscratch.com,easycheesyvegetarian.com,cleananddelicious.com,heynutritionlady.com,fooddoodles.com,southernplate.com,littlespoonfarm.com,sallysbakingaddiction.com,justataste.com,hearthookhome.com,beatthebudget.com,preventionrd.com,foodiecrush.com,allwaysdelicious.com,momontimeout.com,kitchentreaty.com,tastesbetterfromscratch.com,mynaturalfamily.com,pickyeaterblog.com,thelemonbowl.com,ambitiouskitchen.com,simplyquinoa.com,whiteonricecouple.com,cookiesandcups.com,inspiralized.com,momswithcrockpots.com,againstallgrain.com,howsweeteats.com,cookincanuck.com,hummusapien.com,healthygreenkitchen.com,thriftyfrugalmom.com,fedandfit.com,chelseasmessyapron.com,yourhomebasedmom.com,pressurecookingtoday.com,littlespicejar.com,dinnerthendessert.com,dessertnowdinnerlater.com,detoxinista.com,torontosun.com,parade.com,athlonsports.com,edmontonsun.com,canoe.com,driving.ca,vancouversun.com,spendwithpennies.com,saltandbaker.com,sporked.com,concertarchives.org,laurenslatest.com,muybuenoblog.com,handletheheat.com,paleomg.com,acouplecooks.com,101cookbooks.com,healthy-delicious.com,simple-nourished-living.com,ourbestbites.com,rachelcooks.com,giverecipe.com,healthynibblesandbits.com,sweetandsavorymeals.com,livingwellmom.com,theblondcook.com,wearychef.com,damndelicious.net,pcguide.com,micechat.com,thecafesucrefarine.com,realmenrealstyle.com,mmo-champion.com,nursefern.com,mtgsalvation.com,elliott.org,ohsweetbasil.com,mocoshow.com,thefpsreview.com,jaroflemons.com,russianmachineneverbreaks.com,appunwrapper.com,theimpulsivebuy.com,cruisehive.com,thurrott.com,twinsdaily.com,zhangcatherine.com,ministryofcurry.com,thewoksoflife.com,idownloadblog.com,thescranline.com,rachlmansfield.com,vincenzosplate.com,natashaskitchen.com,glutenfreeonashoestring.com,preppykitchen.com,starwarsunlimited.gg,theconsciousplantkitchen.com,archerytalk.com,gundamcard.gg,marvel.church,mamainastitch.com,myquietkitchen.com,anoregoncottage.com,twopeasandtheirpod.com,onceuponachef.com,currytrail.in,stephiecooks.com,iambaker.net,diethood.com,hot-thai-kitchen.com,grownandflown.com,thistlewoodfarms.com,thekoreanvegan.com,maangchi.com,whatgreatgrandmaate.com,365daysofbakingandmore.com,asweetpeachef.com,afarmgirlsdabbles.com,connoisseurusveg.com,veganricha.com,chefsavvy.com,julieblanner.com,overclock.net,pantrymama.com,joyfoodsunshine.com,sundaysuppermovement.com,gimmesomeoven.com,lexiscleankitchen.com,crockpotladies.com,kitchendivas.com,garminrumors.com,crayonsandcravings.com,dinneratthezoo.com,40plusstyle.com,andrewzimmern.com,anitalianinmykitchen.com,bromabakery.com,hannahmageerd.com,justagirlandherblog.com,machinelearningmastery.com,momsdish.com,pinchofyum.com,urbanfarmandkitchen.com,loveandlemons.com,mybakingaddiction.com,recipetineats.com,zenless.gg,prydwen.gg,jeepforum.com,ifish.net,frugalvillage.com,e46fanatics.com,corral.net,wutheringwaves.gg,umamusume.gg,traveler.gg,stardb.gg,snowbreak.gg,pokemontcgzone.com,moco.gg,lostsword.gg,honkai.gg,expedition33.gg,dotgg.gg,diablo4.gg,destiny2zone.com,iphoneincanada.ca,solveyourtech.com,favfamilyrecipes.com,spicysouthernkitchen.com,yourcupofcake.com,emilybites.com,dailydishrecipes.com,tidymom.net,thekitchenmagpie.com,thebestcakerecipes.com,amybakesbread.com,butternutbakeryblog.com,ballexclusives.com,runtothefinish.com,canonrumors.com,liliputing.com,simply-delicious-food.com,pipandebby.com,greensnchocolate.com,onionringsandthings.com,aheadofthyme.com,whipperberry.com,closetcooking.com,nutmegnanny.com,chumplady.com,laurafuentes.com,medievalists.net,therecipecritic.com,thefitchen.com,foodfaithfitness.com,kirbiecravings.com,umamigirl.com,simplywhisked.com,godairyfree.org,forkknifeswoon.com,makingthymeforhealth.com,premeditatedleftovers.com,justonecookbook.com,runningtothekitchen.com,halfbakedharvest.com,wellplated.com,platingsandpairings.com,foxeslovelemons.com,crunchycreamysweet.com,backforseconds.com,cookingclassy.com,brighteyedbaker.com,hoosierhomemade.com,entertainingwithbeth.com,tidefans.com,butterbeready.com,nourishedbynic.com,juliasalbum.com,fromvalerieskitchen.com,iamhomesteader.com,kdnuggets.com,androidheadlines.com,insider-gaming.com,juliescafebakery.com,ohsheglows.com,averiecooks.com,nomnompaleo.com,healthyfitnessmeals.com,redcurrantbakery.com,the-girl-who-ate-everything.com,stylegirlfriend.com,acedarspoon.com,addapinch.com,amandascookin.com,aprettylifeinthesuburbs.com,bakedbree.com,bakedbyrachel.com,barbarabakes.com,feastingathome.com,feedmephoebe.com,framedcooks.com,healthylittlefoodies.com,hungrypaprikas.com,ibreatheimhungry.com,littlesunnykitchen.com,melskitchencafe.com,mexicanfoodjournal.com,mountainmamacooks.com,mycolombianrecipes.com,neighborfoodblog.com,seededatthetable.com,shugarysweets.com,tasteandtellblog.com,thebakermama.com,theendlessmeal.com,thefoodieaffair.com,themediterraneandish.com,thewanderlustkitchen.com,whatjewwannaeat.com,gearpatrol.com,studyfinds.org,unefemme.net,hummingbirdhigh.com#%#//scriptlet('prevent-xhr', 'ads.adthrive.com')
-marcellinaincucina.com,allkpop.com,fashionbeans.com,runnersblueprint.com,justsotasty.com,productivityspot.com,ratracerebellion.com,studyfinds.com,toyhabits.com,breaddad.com,babyledfeeding.com,redhousespice.com,thegirlinspired.com,cherryonmysundae.com,techjunkie.com,ootrandomizer.com,cookedandloved.com,gcaptain.com,insidethemagic.net,hungryenoughtoeatsix.com,healthyrecipesblogs.com,panlasangpinoy.com,esportstales.com,oilprice.com,stitchbyfay.com,riftdecks.com,cooktoria.com,guidingtech.com,411mania.com,wdio.com,kstp.com,kob.com,kaaltv.com,techwiser.com,osxdaily.com,cheerfulcook.com,nosidebar.com,theperfectloaf.com,gardenbetty.com,draftsim.com,itechguides.com,macobserver.com,rogerebert.com,mp1st.com,disneytouristblog.com,mtgdecks.net,farmersalmanac.com,thecookinchicks.com,bydeannyd.com,scam-detector.com,whattocooktoday.com,theforkedspoon.com,budgetbytes.com,fearlessdining.com,mamagourmand.com,rachaelsgoodeats.com,texanerin.com,thisvivaciouslife.com,letthemeatgfcake.com,bakerita.com,meaningfuleats.com,lazycatkitchen.com,chocolatecoveredkatie.com,thebigmansworld.com,sugarfreelondoner.com,electricteeth.com,ultrabookreview.com,glutenfreepalate.com,gadgetreview.com,fufuskitchen.com,awfulannouncing.com,biancazapatka.com,ladysavings.com,activewild.com,mexicoinmykitchen.com,naturallieplantbased.com,padresmission.com,mygluten-freekitchen.com,greatergood.com,alattefood.com,the5krunner.com,seasonedskilletblog.com,mealprepmanual.com,theeburgerdude.com,rainbowplantlife.com,myballard.com,joyusgarden.com,cakebycourtney.com,littlesweetbaker.com,lifestyleofafoodie.com,eatingonadime.com,bestfriendsforfrosting.com,cafedelites.com,thestayathomechef.com,bakerbynature.com,cookieandkate.com,modernhoney.com,prettysimplesweet.com,scientificallysweet.com,seededatthetable.com,courtneyssweets.com,biddytarot.com,sarahsvegankitchen.com,chunkbase.com,tacoma4g.com,mavericktruckclub.com,f150gen14.com,4runner6g.com,leafyplace.com,lfpress.com,almanac.com,wholesomeyum.com,wenthere8this.com,joyousapron.com,blesserhouse.com,czn.gg,starwarsunlimited.gg,playingmtg.com,nikke.gg,neverness.gg,bluearchive.gg,endfield.gg,cookierun.gg,dcworldscollide.gg,digimonzone.com,dragonball.gg,fabtcg.gg,lorcana.gg,marvelrivals.gg,marvelsnapzone.com,onepiece.gg,playingmtg.com,ptcgpocket.gg,riftbound.gg,shadowverse.gg,thebazaarzone.com,thecookingfoodie.com,freshbeanbakery.com,visualcapitalist.com,rdr2.org,kingshotcalculator.com,thebestideasforkids.com,elliott.org,damndelicious.net,dessertswithbenefits.com,cookingclassy.com,inkatrinaskitchen.com,creative-culinary.com,spatuladesserts.com,kitchennostalgia.com,cookincanuck.com,mykoreankitchen.com,vegrecipesofindia.com,spiceupthecurry.com,orchidbliss.com,feelgoodfoodie.net,deltiasgaming.com,broncosportforum.com,alldayidreamaboutfood.com,all-nationz.com,ontariofarmer.com,247wallst.com,notateslaapp.com,cybertruckownersclub.com,wnyt.com,epicgardening.com,davesgarden.com,savvygardening.com,lifeasastrawberry.com,cravingsofalunatic.com,olgasflavorfactory.com,tablefortwoblog.com,skinnytaste.com,louisianacookin.com,laurenfromscratch.com,easycheesyvegetarian.com,cleananddelicious.com,heynutritionlady.com,fooddoodles.com,southernplate.com,littlespoonfarm.com,sallysbakingaddiction.com,justataste.com,hearthookhome.com,beatthebudget.com,preventionrd.com,foodiecrush.com,allwaysdelicious.com,momontimeout.com,kitchentreaty.com,tastesbetterfromscratch.com,mynaturalfamily.com,pickyeaterblog.com,thelemonbowl.com,ambitiouskitchen.com,simplyquinoa.com,whiteonricecouple.com,cookiesandcups.com,inspiralized.com,momswithcrockpots.com,againstallgrain.com,howsweeteats.com,cookincanuck.com,hummusapien.com,healthygreenkitchen.com,thriftyfrugalmom.com,fedandfit.com,chelseasmessyapron.com,yourhomebasedmom.com,pressurecookingtoday.com,littlespicejar.com,dinnerthendessert.com,dessertnowdinnerlater.com,detoxinista.com,torontosun.com,parade.com,athlonsports.com,edmontonsun.com,canoe.com,driving.ca,vancouversun.com,spendwithpennies.com,saltandbaker.com,sporked.com,concertarchives.org,laurenslatest.com,muybuenoblog.com,handletheheat.com,paleomg.com,acouplecooks.com,101cookbooks.com,healthy-delicious.com,simple-nourished-living.com,ourbestbites.com,rachelcooks.com,giverecipe.com,healthynibblesandbits.com,sweetandsavorymeals.com,livingwellmom.com,theblondcook.com,wearychef.com,damndelicious.net,pcguide.com,micechat.com,thecafesucrefarine.com,realmenrealstyle.com,mmo-champion.com,nursefern.com,mtgsalvation.com,elliott.org,ohsweetbasil.com,mocoshow.com,thefpsreview.com,jaroflemons.com,russianmachineneverbreaks.com,appunwrapper.com,theimpulsivebuy.com,cruisehive.com,thurrott.com,twinsdaily.com,zhangcatherine.com,ministryofcurry.com,thewoksoflife.com,idownloadblog.com,thescranline.com,rachlmansfield.com,vincenzosplate.com,natashaskitchen.com,glutenfreeonashoestring.com,preppykitchen.com,starwarsunlimited.gg,theconsciousplantkitchen.com,archerytalk.com,gundamcard.gg,marvel.church,mamainastitch.com,myquietkitchen.com,anoregoncottage.com,twopeasandtheirpod.com,onceuponachef.com,currytrail.in,stephiecooks.com,iambaker.net,diethood.com,hot-thai-kitchen.com,grownandflown.com,thistlewoodfarms.com,thekoreanvegan.com,maangchi.com,whatgreatgrandmaate.com,365daysofbakingandmore.com,asweetpeachef.com,afarmgirlsdabbles.com,connoisseurusveg.com,veganricha.com,chefsavvy.com,julieblanner.com,overclock.net,pantrymama.com,joyfoodsunshine.com,sundaysuppermovement.com,gimmesomeoven.com,lexiscleankitchen.com,crockpotladies.com,kitchendivas.com,garminrumors.com,crayonsandcravings.com,dinneratthezoo.com,40plusstyle.com,andrewzimmern.com,anitalianinmykitchen.com,bromabakery.com,hannahmageerd.com,justagirlandherblog.com,machinelearningmastery.com,momsdish.com,pinchofyum.com,urbanfarmandkitchen.com,loveandlemons.com,mybakingaddiction.com,recipetineats.com,zenless.gg,prydwen.gg,jeepforum.com,ifish.net,frugalvillage.com,e46fanatics.com,corral.net,wutheringwaves.gg,umamusume.gg,traveler.gg,stardb.gg,snowbreak.gg,pokemontcgzone.com,moco.gg,lostsword.gg,honkai.gg,expedition33.gg,dotgg.gg,diablo4.gg,destiny2zone.com,iphoneincanada.ca,solveyourtech.com,favfamilyrecipes.com,spicysouthernkitchen.com,yourcupofcake.com,emilybites.com,dailydishrecipes.com,tidymom.net,thekitchenmagpie.com,thebestcakerecipes.com,amybakesbread.com,butternutbakeryblog.com,ballexclusives.com,runtothefinish.com,canonrumors.com,liliputing.com,simply-delicious-food.com,pipandebby.com,greensnchocolate.com,onionringsandthings.com,aheadofthyme.com,whipperberry.com,closetcooking.com,nutmegnanny.com,chumplady.com,laurafuentes.com,medievalists.net,therecipecritic.com,thefitchen.com,foodfaithfitness.com,kirbiecravings.com,umamigirl.com,simplywhisked.com,godairyfree.org,forkknifeswoon.com,makingthymeforhealth.com,premeditatedleftovers.com,justonecookbook.com,runningtothekitchen.com,halfbakedharvest.com,wellplated.com,platingsandpairings.com,foxeslovelemons.com,crunchycreamysweet.com,backforseconds.com,cookingclassy.com,brighteyedbaker.com,hoosierhomemade.com,entertainingwithbeth.com,tidefans.com,butterbeready.com,nourishedbynic.com,juliasalbum.com,fromvalerieskitchen.com,iamhomesteader.com,kdnuggets.com,androidheadlines.com,insider-gaming.com,juliescafebakery.com,ohsheglows.com,averiecooks.com,nomnompaleo.com,healthyfitnessmeals.com,redcurrantbakery.com,the-girl-who-ate-everything.com,stylegirlfriend.com,acedarspoon.com,addapinch.com,amandascookin.com,aprettylifeinthesuburbs.com,bakedbree.com,bakedbyrachel.com,barbarabakes.com,feastingathome.com,feedmephoebe.com,framedcooks.com,healthylittlefoodies.com,hungrypaprikas.com,ibreatheimhungry.com,littlesunnykitchen.com,melskitchencafe.com,mexicanfoodjournal.com,mountainmamacooks.com,mycolombianrecipes.com,neighborfoodblog.com,seededatthetable.com,shugarysweets.com,tasteandtellblog.com,thebakermama.com,theendlessmeal.com,thefoodieaffair.com,themediterraneandish.com,thewanderlustkitchen.com,whatjewwannaeat.com,gearpatrol.com,studyfinds.org,unefemme.net,hummingbirdhigh.com#%#//scriptlet('set-cookie', '__adblocker', 'false')
 marcpapeghin.com#@#a[href^="https://www.sheetmusicplus.com/"][href*="?aff_id="]
 marcusoscarsson.se#@#.ad-loaded
 marie-claire.es##+js(set, ads, true)
@@ -99417,6 +99427,8 @@ ourcoincash.xyz,teamxnovel.com,games-manuals.com,ak4ar.*,akw.to,xn--mgba7fjn.*,a
 ourjav.com##[width="300"]
 ourmatch.me##.adv21
 ourshemales.com##.c-banner
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 ourwindsor.ca##div[data-lpos="more-from-ourwindsor-ca-partners"]
 ourworldofenergy.com###sponsors_container
 out.com#@#div[id^="dfp-ad-"]
@@ -102734,8 +102746,8 @@ portwatch-vi.xyz##main > section.wrap:has(> div a[href^="https://www.instant-gam
 pos.baidu.com##.container,#container
 poscigi.pl##.bsaPopupWrapper
 poscigi.pl##.bsaPopupWrapperBg
-posemaniacs.com##.h-\[250px\]
 posemaniacs.com##.tabletL\:w-\[728px\]
+posemaniacs.com,pros.lol##.h-\[250px\]
 poshmark.*##div[class^="col-"]:has(> [data-et-prop-promoted_listing_tracking_info])
 positanonotizie.it###adblockwarning
 positioniseverything.net###pie-site-wrapper
@@ -104396,6 +104408,8 @@ rakyatku.com,jateng.inews.id##.ads_mobile_wrap
 rallyandrace.pl##div[id^="oa-360-"]
 rambler.ru##.banner-wrapper
 rambler.ru##amp-iframe[src^="https://mg.lentainform.com/"]
+rambler.ru##body > div[class$="_root"] > div:not([class*="_"]):has(> div[id^="capirs-"])
+rambler.ru##body > div[class$="_root"] > div[class$="_preload"]
 rambler.ru##div[class^="bannerContainer"]
 rambler.ru##div[class^="container-"]:has(> amp-embed[data-container*="ScriptRoot"])
 rambler.ru##div[style="height: 250px; margin-bottom: 15px;"]
@@ -110974,6 +110988,8 @@ swooon.com##.advert-holder
 swordz.io##div[style="width:300; height: 250; background-color: #000"]
 swordz.io##div[style="width:336; height: 280; background-color: #000; display: inline-block"]
 swtestacademy.com#?#.inside-right-sidebar > aside.widget:has(ins.adsbygoogle)
+swtorista.com,marcellinaincucina.com,allkpop.com,fashionbeans.com,runnersblueprint.com,justsotasty.com,productivityspot.com,ratracerebellion.com,studyfinds.com,toyhabits.com,breaddad.com,babyledfeeding.com,redhousespice.com,thegirlinspired.com,cherryonmysundae.com,techjunkie.com,ootrandomizer.com,cookedandloved.com,gcaptain.com,insidethemagic.net,hungryenoughtoeatsix.com,healthyrecipesblogs.com,panlasangpinoy.com,esportstales.com,oilprice.com,stitchbyfay.com,riftdecks.com,cooktoria.com,guidingtech.com,411mania.com,wdio.com,kstp.com,kob.com,kaaltv.com,techwiser.com,osxdaily.com,cheerfulcook.com,nosidebar.com,theperfectloaf.com,gardenbetty.com,draftsim.com,itechguides.com,macobserver.com,rogerebert.com,mp1st.com,disneytouristblog.com,mtgdecks.net,farmersalmanac.com,thecookinchicks.com,bydeannyd.com,scam-detector.com,whattocooktoday.com,theforkedspoon.com,budgetbytes.com,fearlessdining.com,mamagourmand.com,rachaelsgoodeats.com,texanerin.com,thisvivaciouslife.com,letthemeatgfcake.com,bakerita.com,meaningfuleats.com,lazycatkitchen.com,chocolatecoveredkatie.com,thebigmansworld.com,sugarfreelondoner.com,electricteeth.com,ultrabookreview.com,glutenfreepalate.com,gadgetreview.com,fufuskitchen.com,awfulannouncing.com,biancazapatka.com,ladysavings.com,activewild.com,mexicoinmykitchen.com,naturallieplantbased.com,padresmission.com,mygluten-freekitchen.com,greatergood.com,alattefood.com,the5krunner.com,seasonedskilletblog.com,mealprepmanual.com,theeburgerdude.com,rainbowplantlife.com,myballard.com,joyusgarden.com,cakebycourtney.com,littlesweetbaker.com,lifestyleofafoodie.com,eatingonadime.com,bestfriendsforfrosting.com,cafedelites.com,thestayathomechef.com,bakerbynature.com,cookieandkate.com,modernhoney.com,prettysimplesweet.com,scientificallysweet.com,seededatthetable.com,courtneyssweets.com,biddytarot.com,sarahsvegankitchen.com,chunkbase.com,tacoma4g.com,mavericktruckclub.com,f150gen14.com,4runner6g.com,leafyplace.com,lfpress.com,almanac.com,wholesomeyum.com,wenthere8this.com,joyousapron.com,blesserhouse.com,czn.gg,starwarsunlimited.gg,playingmtg.com,nikke.gg,neverness.gg,bluearchive.gg,endfield.gg,cookierun.gg,dcworldscollide.gg,digimonzone.com,dragonball.gg,fabtcg.gg,lorcana.gg,marvelrivals.gg,marvelsnapzone.com,onepiece.gg,playingmtg.com,ptcgpocket.gg,riftbound.gg,shadowverse.gg,thebazaarzone.com,thecookingfoodie.com,freshbeanbakery.com,visualcapitalist.com,rdr2.org,kingshotcalculator.com,thebestideasforkids.com,elliott.org,damndelicious.net,dessertswithbenefits.com,cookingclassy.com,inkatrinaskitchen.com,creative-culinary.com,spatuladesserts.com,kitchennostalgia.com,cookincanuck.com,mykoreankitchen.com,vegrecipesofindia.com,spiceupthecurry.com,orchidbliss.com,feelgoodfoodie.net,deltiasgaming.com,broncosportforum.com,alldayidreamaboutfood.com,all-nationz.com,ontariofarmer.com,247wallst.com,notateslaapp.com,cybertruckownersclub.com,wnyt.com,epicgardening.com,davesgarden.com,savvygardening.com,lifeasastrawberry.com,cravingsofalunatic.com,olgasflavorfactory.com,tablefortwoblog.com,skinnytaste.com,louisianacookin.com,laurenfromscratch.com,easycheesyvegetarian.com,cleananddelicious.com,heynutritionlady.com,fooddoodles.com,southernplate.com,littlespoonfarm.com,sallysbakingaddiction.com,justataste.com,hearthookhome.com,beatthebudget.com,preventionrd.com,foodiecrush.com,allwaysdelicious.com,momontimeout.com,kitchentreaty.com,tastesbetterfromscratch.com,mynaturalfamily.com,pickyeaterblog.com,thelemonbowl.com,ambitiouskitchen.com,simplyquinoa.com,whiteonricecouple.com,cookiesandcups.com,inspiralized.com,momswithcrockpots.com,againstallgrain.com,howsweeteats.com,cookincanuck.com,hummusapien.com,healthygreenkitchen.com,thriftyfrugalmom.com,fedandfit.com,chelseasmessyapron.com,yourhomebasedmom.com,pressurecookingtoday.com,littlespicejar.com,dinnerthendessert.com,dessertnowdinnerlater.com,detoxinista.com,torontosun.com,parade.com,athlonsports.com,edmontonsun.com,canoe.com,driving.ca,vancouversun.com,spendwithpennies.com,saltandbaker.com,sporked.com,concertarchives.org,laurenslatest.com,muybuenoblog.com,handletheheat.com,paleomg.com,acouplecooks.com,101cookbooks.com,healthy-delicious.com,simple-nourished-living.com,ourbestbites.com,rachelcooks.com,giverecipe.com,healthynibblesandbits.com,sweetandsavorymeals.com,livingwellmom.com,theblondcook.com,wearychef.com,damndelicious.net,pcguide.com,micechat.com,thecafesucrefarine.com,realmenrealstyle.com,mmo-champion.com,nursefern.com,mtgsalvation.com,elliott.org,ohsweetbasil.com,mocoshow.com,thefpsreview.com,jaroflemons.com,russianmachineneverbreaks.com,appunwrapper.com,theimpulsivebuy.com,cruisehive.com,thurrott.com,twinsdaily.com,zhangcatherine.com,ministryofcurry.com,thewoksoflife.com,idownloadblog.com,thescranline.com,rachlmansfield.com,vincenzosplate.com,natashaskitchen.com,glutenfreeonashoestring.com,preppykitchen.com,starwarsunlimited.gg,theconsciousplantkitchen.com,archerytalk.com,gundamcard.gg,marvel.church,mamainastitch.com,myquietkitchen.com,anoregoncottage.com,twopeasandtheirpod.com,onceuponachef.com,currytrail.in,stephiecooks.com,iambaker.net,diethood.com,hot-thai-kitchen.com,grownandflown.com,thistlewoodfarms.com,thekoreanvegan.com,maangchi.com,whatgreatgrandmaate.com,365daysofbakingandmore.com,asweetpeachef.com,afarmgirlsdabbles.com,connoisseurusveg.com,veganricha.com,chefsavvy.com,julieblanner.com,overclock.net,pantrymama.com,joyfoodsunshine.com,sundaysuppermovement.com,gimmesomeoven.com,lexiscleankitchen.com,crockpotladies.com,kitchendivas.com,garminrumors.com,crayonsandcravings.com,dinneratthezoo.com,40plusstyle.com,andrewzimmern.com,anitalianinmykitchen.com,bromabakery.com,hannahmageerd.com,justagirlandherblog.com,machinelearningmastery.com,momsdish.com,pinchofyum.com,urbanfarmandkitchen.com,loveandlemons.com,mybakingaddiction.com,recipetineats.com,zenless.gg,prydwen.gg,jeepforum.com,ifish.net,frugalvillage.com,e46fanatics.com,corral.net,wutheringwaves.gg,umamusume.gg,traveler.gg,stardb.gg,snowbreak.gg,pokemontcgzone.com,moco.gg,lostsword.gg,honkai.gg,expedition33.gg,dotgg.gg,diablo4.gg,destiny2zone.com,iphoneincanada.ca,solveyourtech.com,favfamilyrecipes.com,spicysouthernkitchen.com,yourcupofcake.com,emilybites.com,dailydishrecipes.com,tidymom.net,thekitchenmagpie.com,thebestcakerecipes.com,amybakesbread.com,butternutbakeryblog.com,ballexclusives.com,runtothefinish.com,canonrumors.com,liliputing.com,simply-delicious-food.com,pipandebby.com,greensnchocolate.com,onionringsandthings.com,aheadofthyme.com,whipperberry.com,closetcooking.com,nutmegnanny.com,chumplady.com,laurafuentes.com,medievalists.net,therecipecritic.com,thefitchen.com,foodfaithfitness.com,kirbiecravings.com,umamigirl.com,simplywhisked.com,godairyfree.org,forkknifeswoon.com,makingthymeforhealth.com,premeditatedleftovers.com,justonecookbook.com,runningtothekitchen.com,halfbakedharvest.com,wellplated.com,platingsandpairings.com,foxeslovelemons.com,crunchycreamysweet.com,backforseconds.com,cookingclassy.com,brighteyedbaker.com,hoosierhomemade.com,entertainingwithbeth.com,tidefans.com,butterbeready.com,nourishedbynic.com,juliasalbum.com,fromvalerieskitchen.com,iamhomesteader.com,kdnuggets.com,androidheadlines.com,insider-gaming.com,juliescafebakery.com,ohsheglows.com,averiecooks.com,nomnompaleo.com,healthyfitnessmeals.com,redcurrantbakery.com,the-girl-who-ate-everything.com,stylegirlfriend.com,acedarspoon.com,addapinch.com,amandascookin.com,aprettylifeinthesuburbs.com,bakedbree.com,bakedbyrachel.com,barbarabakes.com,feastingathome.com,feedmephoebe.com,framedcooks.com,healthylittlefoodies.com,hungrypaprikas.com,ibreatheimhungry.com,littlesunnykitchen.com,melskitchencafe.com,mexicanfoodjournal.com,mountainmamacooks.com,mycolombianrecipes.com,neighborfoodblog.com,seededatthetable.com,shugarysweets.com,tasteandtellblog.com,thebakermama.com,theendlessmeal.com,thefoodieaffair.com,themediterraneandish.com,thewanderlustkitchen.com,whatjewwannaeat.com,gearpatrol.com,studyfinds.org,unefemme.net,hummingbirdhigh.com#%#//scriptlet('prevent-xhr', 'ads.adthrive.com')
+swtorista.com,marcellinaincucina.com,allkpop.com,fashionbeans.com,runnersblueprint.com,justsotasty.com,productivityspot.com,ratracerebellion.com,studyfinds.com,toyhabits.com,breaddad.com,babyledfeeding.com,redhousespice.com,thegirlinspired.com,cherryonmysundae.com,techjunkie.com,ootrandomizer.com,cookedandloved.com,gcaptain.com,insidethemagic.net,hungryenoughtoeatsix.com,healthyrecipesblogs.com,panlasangpinoy.com,esportstales.com,oilprice.com,stitchbyfay.com,riftdecks.com,cooktoria.com,guidingtech.com,411mania.com,wdio.com,kstp.com,kob.com,kaaltv.com,techwiser.com,osxdaily.com,cheerfulcook.com,nosidebar.com,theperfectloaf.com,gardenbetty.com,draftsim.com,itechguides.com,macobserver.com,rogerebert.com,mp1st.com,disneytouristblog.com,mtgdecks.net,farmersalmanac.com,thecookinchicks.com,bydeannyd.com,scam-detector.com,whattocooktoday.com,theforkedspoon.com,budgetbytes.com,fearlessdining.com,mamagourmand.com,rachaelsgoodeats.com,texanerin.com,thisvivaciouslife.com,letthemeatgfcake.com,bakerita.com,meaningfuleats.com,lazycatkitchen.com,chocolatecoveredkatie.com,thebigmansworld.com,sugarfreelondoner.com,electricteeth.com,ultrabookreview.com,glutenfreepalate.com,gadgetreview.com,fufuskitchen.com,awfulannouncing.com,biancazapatka.com,ladysavings.com,activewild.com,mexicoinmykitchen.com,naturallieplantbased.com,padresmission.com,mygluten-freekitchen.com,greatergood.com,alattefood.com,the5krunner.com,seasonedskilletblog.com,mealprepmanual.com,theeburgerdude.com,rainbowplantlife.com,myballard.com,joyusgarden.com,cakebycourtney.com,littlesweetbaker.com,lifestyleofafoodie.com,eatingonadime.com,bestfriendsforfrosting.com,cafedelites.com,thestayathomechef.com,bakerbynature.com,cookieandkate.com,modernhoney.com,prettysimplesweet.com,scientificallysweet.com,seededatthetable.com,courtneyssweets.com,biddytarot.com,sarahsvegankitchen.com,chunkbase.com,tacoma4g.com,mavericktruckclub.com,f150gen14.com,4runner6g.com,leafyplace.com,lfpress.com,almanac.com,wholesomeyum.com,wenthere8this.com,joyousapron.com,blesserhouse.com,czn.gg,starwarsunlimited.gg,playingmtg.com,nikke.gg,neverness.gg,bluearchive.gg,endfield.gg,cookierun.gg,dcworldscollide.gg,digimonzone.com,dragonball.gg,fabtcg.gg,lorcana.gg,marvelrivals.gg,marvelsnapzone.com,onepiece.gg,playingmtg.com,ptcgpocket.gg,riftbound.gg,shadowverse.gg,thebazaarzone.com,thecookingfoodie.com,freshbeanbakery.com,visualcapitalist.com,rdr2.org,kingshotcalculator.com,thebestideasforkids.com,elliott.org,damndelicious.net,dessertswithbenefits.com,cookingclassy.com,inkatrinaskitchen.com,creative-culinary.com,spatuladesserts.com,kitchennostalgia.com,cookincanuck.com,mykoreankitchen.com,vegrecipesofindia.com,spiceupthecurry.com,orchidbliss.com,feelgoodfoodie.net,deltiasgaming.com,broncosportforum.com,alldayidreamaboutfood.com,all-nationz.com,ontariofarmer.com,247wallst.com,notateslaapp.com,cybertruckownersclub.com,wnyt.com,epicgardening.com,davesgarden.com,savvygardening.com,lifeasastrawberry.com,cravingsofalunatic.com,olgasflavorfactory.com,tablefortwoblog.com,skinnytaste.com,louisianacookin.com,laurenfromscratch.com,easycheesyvegetarian.com,cleananddelicious.com,heynutritionlady.com,fooddoodles.com,southernplate.com,littlespoonfarm.com,sallysbakingaddiction.com,justataste.com,hearthookhome.com,beatthebudget.com,preventionrd.com,foodiecrush.com,allwaysdelicious.com,momontimeout.com,kitchentreaty.com,tastesbetterfromscratch.com,mynaturalfamily.com,pickyeaterblog.com,thelemonbowl.com,ambitiouskitchen.com,simplyquinoa.com,whiteonricecouple.com,cookiesandcups.com,inspiralized.com,momswithcrockpots.com,againstallgrain.com,howsweeteats.com,cookincanuck.com,hummusapien.com,healthygreenkitchen.com,thriftyfrugalmom.com,fedandfit.com,chelseasmessyapron.com,yourhomebasedmom.com,pressurecookingtoday.com,littlespicejar.com,dinnerthendessert.com,dessertnowdinnerlater.com,detoxinista.com,torontosun.com,parade.com,athlonsports.com,edmontonsun.com,canoe.com,driving.ca,vancouversun.com,spendwithpennies.com,saltandbaker.com,sporked.com,concertarchives.org,laurenslatest.com,muybuenoblog.com,handletheheat.com,paleomg.com,acouplecooks.com,101cookbooks.com,healthy-delicious.com,simple-nourished-living.com,ourbestbites.com,rachelcooks.com,giverecipe.com,healthynibblesandbits.com,sweetandsavorymeals.com,livingwellmom.com,theblondcook.com,wearychef.com,damndelicious.net,pcguide.com,micechat.com,thecafesucrefarine.com,realmenrealstyle.com,mmo-champion.com,nursefern.com,mtgsalvation.com,elliott.org,ohsweetbasil.com,mocoshow.com,thefpsreview.com,jaroflemons.com,russianmachineneverbreaks.com,appunwrapper.com,theimpulsivebuy.com,cruisehive.com,thurrott.com,twinsdaily.com,zhangcatherine.com,ministryofcurry.com,thewoksoflife.com,idownloadblog.com,thescranline.com,rachlmansfield.com,vincenzosplate.com,natashaskitchen.com,glutenfreeonashoestring.com,preppykitchen.com,starwarsunlimited.gg,theconsciousplantkitchen.com,archerytalk.com,gundamcard.gg,marvel.church,mamainastitch.com,myquietkitchen.com,anoregoncottage.com,twopeasandtheirpod.com,onceuponachef.com,currytrail.in,stephiecooks.com,iambaker.net,diethood.com,hot-thai-kitchen.com,grownandflown.com,thistlewoodfarms.com,thekoreanvegan.com,maangchi.com,whatgreatgrandmaate.com,365daysofbakingandmore.com,asweetpeachef.com,afarmgirlsdabbles.com,connoisseurusveg.com,veganricha.com,chefsavvy.com,julieblanner.com,overclock.net,pantrymama.com,joyfoodsunshine.com,sundaysuppermovement.com,gimmesomeoven.com,lexiscleankitchen.com,crockpotladies.com,kitchendivas.com,garminrumors.com,crayonsandcravings.com,dinneratthezoo.com,40plusstyle.com,andrewzimmern.com,anitalianinmykitchen.com,bromabakery.com,hannahmageerd.com,justagirlandherblog.com,machinelearningmastery.com,momsdish.com,pinchofyum.com,urbanfarmandkitchen.com,loveandlemons.com,mybakingaddiction.com,recipetineats.com,zenless.gg,prydwen.gg,jeepforum.com,ifish.net,frugalvillage.com,e46fanatics.com,corral.net,wutheringwaves.gg,umamusume.gg,traveler.gg,stardb.gg,snowbreak.gg,pokemontcgzone.com,moco.gg,lostsword.gg,honkai.gg,expedition33.gg,dotgg.gg,diablo4.gg,destiny2zone.com,iphoneincanada.ca,solveyourtech.com,favfamilyrecipes.com,spicysouthernkitchen.com,yourcupofcake.com,emilybites.com,dailydishrecipes.com,tidymom.net,thekitchenmagpie.com,thebestcakerecipes.com,amybakesbread.com,butternutbakeryblog.com,ballexclusives.com,runtothefinish.com,canonrumors.com,liliputing.com,simply-delicious-food.com,pipandebby.com,greensnchocolate.com,onionringsandthings.com,aheadofthyme.com,whipperberry.com,closetcooking.com,nutmegnanny.com,chumplady.com,laurafuentes.com,medievalists.net,therecipecritic.com,thefitchen.com,foodfaithfitness.com,kirbiecravings.com,umamigirl.com,simplywhisked.com,godairyfree.org,forkknifeswoon.com,makingthymeforhealth.com,premeditatedleftovers.com,justonecookbook.com,runningtothekitchen.com,halfbakedharvest.com,wellplated.com,platingsandpairings.com,foxeslovelemons.com,crunchycreamysweet.com,backforseconds.com,cookingclassy.com,brighteyedbaker.com,hoosierhomemade.com,entertainingwithbeth.com,tidefans.com,butterbeready.com,nourishedbynic.com,juliasalbum.com,fromvalerieskitchen.com,iamhomesteader.com,kdnuggets.com,androidheadlines.com,insider-gaming.com,juliescafebakery.com,ohsheglows.com,averiecooks.com,nomnompaleo.com,healthyfitnessmeals.com,redcurrantbakery.com,the-girl-who-ate-everything.com,stylegirlfriend.com,acedarspoon.com,addapinch.com,amandascookin.com,aprettylifeinthesuburbs.com,bakedbree.com,bakedbyrachel.com,barbarabakes.com,feastingathome.com,feedmephoebe.com,framedcooks.com,healthylittlefoodies.com,hungrypaprikas.com,ibreatheimhungry.com,littlesunnykitchen.com,melskitchencafe.com,mexicanfoodjournal.com,mountainmamacooks.com,mycolombianrecipes.com,neighborfoodblog.com,seededatthetable.com,shugarysweets.com,tasteandtellblog.com,thebakermama.com,theendlessmeal.com,thefoodieaffair.com,themediterraneandish.com,thewanderlustkitchen.com,whatjewwannaeat.com,gearpatrol.com,studyfinds.org,unefemme.net,hummingbirdhigh.com#%#//scriptlet('set-cookie', '__adblocker', 'false')
 swzz.xyz##div[class^="italianews"]
 sx.xinhuanet.com##.sx_advTab,.sx_moreAdv
 sxl.cn##A[class='logo-link logo-link-sxl']
@@ -118064,6 +118080,7 @@ vox.com##[class]:has(> [data-concert])
 vox.com##[data-concert="outbrain_post_tablet_and_desktop"]
 vox.com,theverge.com##.duet--layout--rail > div[class]:has(> div[class] > div[data-concert])
 vox.de##+js(no-xhr-if, svonm)
+voxalike.com##main.app-shell:style(grid-template-rows: 74px auto minmax(0,1fr) 0 !important;)
 voxalike.com,chinagadgetsreviews.com,ingamenews.com,sheepesports.com,thepostmillennial.com##aside[aria-label="Advertisement"]
 voxar.io###gas-home-rect
 voxelmatters.com##.rss-ads-orizontal
@@ -120211,6 +120228,8 @@ wouterplanet.com#%#//scriptlet('prevent-fetch', '/pagead2\.googlesyndication\.co
 wouterplanet.com#%#//scriptlet('trusted-create-element', 'body', 'div', 'id="admobi"')
 wowbiz.ro##.container > div[style="display: none !important;"] ~ br
 wowbiz.ro#?#.container > div:not([class]):not([id]):first-child:has(> center > .adocean)
+wowcalc.net##.ad-slot:not([data-ad-position$="-sidebar"])
+wowcalc.net#@#.ad-slot
 wowcher.co.uk##.two-by-two-deal:has(a[href*="src=sponsored_search_"])
 wowclassicbis.com##.Banner
 wowescape.com###gameplay > iframe:style(display: block !important;)
@@ -127045,6 +127064,7 @@ zzzyk.com###Tinfo
 ||1kingcasino.fr^
 ||1kinl35iw8ry5umobcien7z9e64vb.cfd^
 ||1kinobig.ru^
+||1kjw7f3nrq36or3ml5ztihz8l9t86.rest^
 ||1kkk.com/wxh_asy.js?cid=
 ||1klink.ru^
 ||1kmb.cn^
@@ -128756,6 +128776,7 @@ zzzyk.com###Tinfo
 ||2p1ih.cn^
 ||2p1kreiqg.de^
 ||2p3ebtxsp.com^
+||2p5nv4lhv9zo17xrr3io.cfd^
 ||2p63il4ecrnpt8k9vwmrcjuewg.cfd^
 ||2p9fyvx.com^
 ||2parale.ro^
@@ -141270,6 +141291,7 @@ zzzyk.com###Tinfo
 ||abaryoyidjcso.store^
 ||abasesheres.cfd^
 ||abasgimental.com^
+||abashesbetter.rest^
 ||abashfireworks.com^
 ||abashinstructor.com^
 ||abashnod.com^
@@ -149619,6 +149641,8 @@ zzzyk.com###Tinfo
 ||ads.rahavard365.com^
 ||ads.raidrive.com^
 ||ads.ramadalimited.com^
+||ads.rapt-c-0.net/abd/abd.js$xmlhttprequest,redirect=noopjs
+||ads.rapt-c-1.net/abd/abd.js$xmlhttprequest,redirect=noopjs
 ||ads.raptivecdn.net^
 ||ads.ratemyprofessors.com^
 ||ads.razorpay.com^
@@ -151669,6 +151693,7 @@ zzzyk.com###Tinfo
 ||adtarget.org^
 ||adtarget.tech^
 ||adtasukaru.com^
+||adtasukaru.com^$third-party
 ||adtcdn.unidadeditorial.es^
 ||adtclickwhite.com^
 ||adtcodepink.com^
@@ -157680,6 +157705,8 @@ zzzyk.com###Tinfo
 ||allbeachtravel.com^
 ||allbeauty.com.tw/GoldPrice/*_CF.php
 ||allbikesputte.be/sumconfirm.php/$all
+||allblock.app^
+||allblock.app^$document
 ||allbloggingtips.com^$3p
 ||allbn.net^
 ||allboard.xobor.de^
@@ -157980,6 +158007,7 @@ zzzyk.com###Tinfo
 ||allusionfussintervention.com^
 ||allusionorganic.com^
 ||allusiontreatmentoven.com^
+||alluutqafahky.space^
 ||alluviocoiffe.cfd^
 ||alluviopurreic.com^
 ||allvegaspoker.com^
@@ -178158,6 +178186,7 @@ zzzyk.com###Tinfo
 ||aywgucxmh.com^
 ||aywikhsw.xyz^
 ||aywpuuwuotpyr.website^
+||aywvusrcggpbc.online^
 ||aywwuqcewtieo.online^
 ||aywzpgaejburp.site^
 ||ayxbetuxafa.com^
@@ -190670,6 +190699,7 @@ zzzyk.com###Tinfo
 ||bqiyxdyovvozy.site^
 ||bqjbjpgu.mygarage.dk^
 ||bqjco.simon.com^
+||bqjngtezslave.space^
 ||bqjqripb.xyz^
 ||bqjukucxjhtvm.website^
 ||bqjyslirjpoxw.space^
@@ -192357,6 +192387,7 @@ zzzyk.com###Tinfo
 ||bsna.galeria-kaufhof.de^
 ||bsna.inno.be^
 ||bsna.saks-off-5th.de^
+||bsnddbvtacupt.website^
 ||bsngbnoaqvgns.space^
 ||bsnge.xyz^
 ||bsnignsv.xyz^
@@ -203742,6 +203773,7 @@ zzzyk.com###Tinfo
 ||chienvoyageur.fr^
 ||chienzul.com^
 ||chiese.site^
+||chiggatomkin.cyou^
 ||chigogloaweth.net^
 ||chihiro.nostalgie.fr^
 ||chihuahuadoorstoppond.com^
@@ -208418,6 +208450,7 @@ zzzyk.com###Tinfo
 ||cnbole.net^
 ||cnbvnc.win^
 ||cnc.multiax.com^
+||cncfrvamgekxm.space^
 ||cncnails.net^
 ||cnco.me^$third-party
 ||cncpt-central.com^
@@ -209431,6 +209464,7 @@ zzzyk.com###Tinfo
 ||colamirus.com^
 ||colanbalkily.com^
 ||colanx.com^
+||colapuchera.com^
 ||colarak.com^
 ||colbit.net^
 ||colbwxlsfenwn.website^
@@ -214162,6 +214196,8 @@ zzzyk.com###Tinfo
 ||cosmosbungos.cyou^
 ||cosmosjackson.com^
 ||cosmosmountain.com^
+||cosmosstorm.mobi^
+||cosmosstorm.pro^
 ||cosokxsztwhfz.website^
 ||cosoyoo.com^
 ||cosplaygalaxy.com^
@@ -215716,6 +215752,7 @@ zzzyk.com###Tinfo
 ||crankwhetter.cfd^
 ||crankyderangeabound.com^
 ||crannyadministervolunteer.com^
+||crantsbenthal.com^
 ||crantscopart.com^
 ||cranyerika.rest^
 ||craommunications.data.adobedc.net^
@@ -216032,6 +216069,7 @@ zzzyk.com###Tinfo
 ||creative.ytboob.live^
 ||creative.ytboob.live^$third-party
 ||creativeassets.asosservices.com^
+||creativebrass.org^
 ||creativecarrer.com^
 ||creativecdn.com/tags?id=*_listing_$~script,~xmlhttprequest,redirect=nooptext,domain=olx.ro,important
 ||creativecdn.com^
@@ -237163,6 +237201,7 @@ zzzyk.com###Tinfo
 ||dneglectionsinter.info^
 ||dneimig.com^
 ||dnejwki2jwnw.eu.cc^
+||dnejwxlgxrxha.space^
 ||dneliqkbeixeri.com^
 ||dnemkhkbsdbl.com^
 ||dnet.mb.qq.com^
@@ -246505,6 +246544,7 @@ zzzyk.com###Tinfo
 ||eewheeds.com^
 ||eewherak.net^
 ||eewhocmi.com^
+||eewoocyglohps.website^
 ||eewvlw.shopaquacarpatica.com^
 ||eexaitie.net^
 ||eexdpbhuaohsx.online^
@@ -246722,6 +246762,7 @@ zzzyk.com###Tinfo
 ||efngeka8czukzyb.ru^
 ||efoepfgcitoqe.online^
 ||efojzbnh.com^
+||efonhlozhvqht.website^
 ||efooheegounoap.net^
 ||eforeantheirma.info^
 ||eforebuthehadsta.org^
@@ -253440,6 +253481,7 @@ zzzyk.com###Tinfo
 ||eveningunarmed.cfd^
 ||evenpatroller.com^
 ||evenro.de^
+||evensankouwhorls.cfd^
 ||evensys.ro^
 ||event-action.popinfo.jp^
 ||event-analytics.inditex.com^
@@ -255895,6 +255937,7 @@ zzzyk.com###Tinfo
 ||ezhefg9gbhgh10.com^
 ||ezhlne.plus-search.com^
 ||eziccr.dedoles.cz^
+||ezifkyjexqllh.space^
 ||ezijyfiq.xyz^
 ||ezine.oupeng.com^
 ||ezjav.com/p.js
@@ -259587,6 +259630,7 @@ zzzyk.com###Tinfo
 ||ff5860d583.com^
 ||ff5bd8d9f8df.com^
 ||ff9ffc838f.com^
+||ff9nqlpgk.com^
 ||ffa9.cn^
 ||ffaamympgd.com^
 ||ffakurqv.shop^
@@ -260152,6 +260196,8 @@ zzzyk.com###Tinfo
 ||fidgetduh.com^
 ||fidgethid.com^
 ||fidhkhqccgqkh.website^
+||fidia-ads.com^
+||fidia-ads.com^$third-party
 ||fidibusbezzlerefaces.cfd^
 ||fidijykiinczk.site^
 ||fidjecdmjqvmnvn.xyz^
@@ -263021,6 +263067,7 @@ zzzyk.com###Tinfo
 ||flowingassuage.com^
 ||flowise.tbllad.com^
 ||flowkbought.qpon^
+||flowkgurdlepenlop.cfd^
 ||flowkquick.cfd^
 ||flowldsb.online^
 ||flowln.com^
@@ -268392,6 +268439,7 @@ zzzyk.com###Tinfo
 ||fypals.parfumania.nl^
 ||fypcy.cyou^
 ||fyphnmoz.com^
+||fypwkoozuozwc.website^
 ||fypxwlxhvwgok.website^
 ||fyqtpfmzmvmgz.website^
 ||fyqvlsvraskhk.online^
@@ -269324,6 +269372,7 @@ zzzyk.com###Tinfo
 ||gaglxx.com/5_
 ||gagnibcan.com^
 ||gagpetwet.com^
+||gagsijpinbul.de^
 ||gagy.fr^
 ||gagysn.floward.com^
 ||gahfinallytame.com^
@@ -278772,6 +278821,7 @@ zzzyk.com###Tinfo
 ||grateeltoaps.net^
 ||grateful-desk.com^
 ||grateful03.com^
+||gratefulcarbon.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
 ||gratefulexamination.com^
@@ -278834,6 +278884,7 @@ zzzyk.com###Tinfo
 ||gravhuppah.qpon^
 ||gravicjibbs.com^
 ||gravicmessiah.space^
+||gravicushabti.com^
 ||gravidanannies.click^
 ||gravidlyineffacuueably.info^
 ||gravidtrekker.com^
@@ -278916,6 +278967,7 @@ zzzyk.com###Tinfo
 ||greatbonushere.life^
 ||greatbonushere.top^
 ||greatcasino.site^
+||greatcello.com^
 ||greatchime.mobi^
 ||greatcpm.com^
 ||greatdestinations.net^
@@ -287701,6 +287753,7 @@ zzzyk.com###Tinfo
 ||gyakunan.net^$doc
 ||gyakusimei.com^$doc
 ||gyantak.com^
+||gyarplawuvnxi.site^
 ||gyassacrunk.cyou^
 ||gyazo.com^$domain=turbobit.net
 ||gybdtg.com^
@@ -296522,6 +296575,7 @@ zzzyk.com###Tinfo
 ||htopensationclie.info^
 ||htoptracker11072023.com^
 ||htpanel.com^
+||htpgfceptxrel.online^
 ||htplaodmknel.one^
 ||htplayground.com^
 ||htpubmceczzdl.space^
@@ -297142,6 +297196,7 @@ zzzyk.com###Tinfo
 ||hujwcb.duesseldorfer-jobanzeiger.de^
 ||huk.zouqgallery.com^
 ||hukbo.com^
+||hukeiryozjtkq.site^
 ||hukelpfulinotaherer.org^
 ||hukfi.com^
 ||hukgttlvayrpo.site^
@@ -301346,6 +301401,7 @@ zzzyk.com###Tinfo
 ||ikfchkzsqdpmb.online^
 ||ikfe4izuhbyqrw8gi8gcmiut1oi18vj.rest^
 ||ikghqz.online-marks.com^
+||ikgkbzkaxdbxn.website^
 ||ikgqgwyopctjn.site^
 ||ikgvweawtkcqx.online^
 ||ikholm.com^
@@ -311323,6 +311379,7 @@ zzzyk.com###Tinfo
 ||jagoiklan.com^
 ||jagopromo.com^
 ||jagqrhvcvoqjw.com^
+||jagvbmfhxsioc.space^
 ||jah.4py3oe.cn^
 ||jahediretictho.info^
 ||jahfkjha.cfd^
@@ -314100,6 +314157,7 @@ zzzyk.com###Tinfo
 ||jkcvevwvgfopog.com^
 ||jkcvfnjafpxnc.online^
 ||jkcyrdigvx.com^
+||jkdakdjwfswto.site^
 ||jkdfsjk.adblock360.com^
 ||jkdkdkwqcrjvx.online^
 ||jkdqm.totaldiabetessupply.com^
@@ -315728,6 +315786,7 @@ zzzyk.com###Tinfo
 ||jrfwfwk.com^
 ||jrge.cn^
 ||jrgeqriwwfaoc.online^
+||jrgfyscoaiwpf.space^
 ||jrghiftjhpkdv.website^
 ||jrglthgz.com^
 ||jrgsr.revolve.com^
@@ -316793,6 +316852,7 @@ zzzyk.com###Tinfo
 ||juhece.uno^
 ||juhepen.com/getadvcode.php?id=
 ||juhepen.com^
+||juhmvfclzttnd.space^
 ||juhn.cn^
 ||juhooqv.cn^
 ||juhuiguoji.wang^
@@ -317352,6 +317412,7 @@ zzzyk.com###Tinfo
 ||jvrppsfgbhesf.site^
 ||jvrsr.bettabot.com^
 ||jvrwil.gabor.de^
+||jvrzdnaailvqj.site^
 ||jvrzozrwhqjxz.space^
 ||jvrzpetgsgqvy.space^
 ||jvs.price.ru^
@@ -318212,6 +318273,7 @@ zzzyk.com###Tinfo
 ||k69wes8q8.com^
 ||k6d.falang.net^
 ||k6f9acdo.xyz^
+||k6nuljq6vq4ppuvorou3vgfo38b3cwkr1.cfd^
 ||k6p5kaelz.com^
 ||k6r.net^
 ||k6syi.space^
@@ -318882,6 +318944,8 @@ zzzyk.com###Tinfo
 ||kassuternes.qpon^
 ||kastafor.com^
 ||kasteehoordopee.net^
+||kastropolites.com^
+||kastropolites.com^$all
 ||kasumikarate.hanagasumi.net^
 ||kasvuvalos.net^
 ||kasych.net^
@@ -319084,6 +319148,7 @@ zzzyk.com###Tinfo
 ||kbghzv63rtjnzx3m.cyou^
 ||kbglfm.com^
 ||kbhaxxsiucgnek.com^
+||kbhcbdmtsbthq.space^
 ||kbhfgtanefcxr.website^
 ||kbhgnyiogmrcl.store^
 ||kbhgyvoquqcfz.online^
@@ -319162,6 +319227,7 @@ zzzyk.com###Tinfo
 ||kbspimym.learndirect.com^
 ||kbstyn.com^
 ||kbswq.bushfirekitchen.com^
+||kbtbilprpaxzm.online^
 ||kbthrx.twojeys.com^
 ||kbtoiwayyezse.com^
 ||kbttemlxdcjxe.site^
@@ -322218,6 +322284,7 @@ zzzyk.com###Tinfo
 ||knbtpty.xyz^
 ||knbvjligawqmh.online^
 ||knc.lv^
+||kncadhtcihblq.website^
 ||kncecafvdeu.info^
 ||kncecafvdeu.org^
 ||knchsipigjaxj.website^
@@ -323548,6 +323615,7 @@ zzzyk.com###Tinfo
 ||krpxzaxqykgwi.website^
 ||krpzrjejyniif.online^
 ||krq.yymmsd.cn^
+||krqeabshyxnbp.space^
 ||krqjfirm.com^
 ||krqole.xyz^
 ||krr894.top^
@@ -326367,6 +326435,7 @@ zzzyk.com###Tinfo
 ||lapietra.go-static.info^
 ||lapinora.at^
 ||lapismizzle.cyou^
+||lapithinswept.cfd^
 ||lapkhy.aventon.com^
 ||lapmangsctv.com.vn^
 ||lapowed.com^
@@ -326463,6 +326532,7 @@ zzzyk.com###Tinfo
 ||larkinflate.com^
 ||larklilac.com^
 ||larkocean.com^
+||larksnonairzachun.cfd^
 ||larkthunder.me^
 ||larkyabandum.com^
 ||larlymckense.com^
@@ -327895,6 +327965,7 @@ zzzyk.com###Tinfo
 ||learnshaw.info^
 ||learntchain.com^
 ||learntinga.com^
+||learntkilning.com^
 ||learntolift.goaserv.com^
 ||learoydfole.click^
 ||learoydonoclea.qpon^
@@ -328007,6 +328078,7 @@ zzzyk.com###Tinfo
 ||ledolrepugn.com^
 ||ledovykapiton.net^
 ||ledqfvbihsgs.com^
+||ledqodgbcnrvc.site^
 ||ledradn.com^
 ||ledraumt.com^
 ||ledrpbwkusvzt.space^
@@ -328039,6 +328111,7 @@ zzzyk.com###Tinfo
 ||leegaroo.xyz^
 ||leekifohie.net^
 ||leektiylpi.com^
+||leekycicalas.com^
 ||leeleo.top^
 ||leeleo.top^$third-party
 ||leelynx.fr^
@@ -332248,6 +332321,7 @@ zzzyk.com###Tinfo
 ||ljjhfw34.fun^
 ||ljjinnxdcknpy.online^
 ||ljjskttqximu.in^
+||ljjxvolmwnilz.site^
 ||ljk.ink^
 ||ljkeuetrgzouh.space^
 ||ljklwagzynotx.website^
@@ -345168,6 +345242,7 @@ zzzyk.com###Tinfo
 ||lqpvvd.naadam.co^
 ||lqpzdi.coppel.com^
 ||lqpzqdtgxebxx.space^
+||lqqmyyszrvvsz.space^
 ||lqqpabnu.com^
 ||lqqpphub.com^
 ||lqqrvip.cn^
@@ -345277,6 +345352,7 @@ zzzyk.com###Tinfo
 ||lrjgllzgqdnbi.website^
 ||lrjjly.rockler.com^
 ||lrjnbf.sabon.co.jp^
+||lrk5mekhb.com^
 ||lrkenrerjkbly.top^
 ||lrkenrerjkljb.top^
 ||lrkfuheobm.one^
@@ -345413,6 +345489,7 @@ zzzyk.com###Tinfo
 ||lsforum.net/cam2/*.gif
 ||lsforum.net/yahooad/
 ||lsfskqpjzosis.space^
+||lsgahgkflbqwk.website^
 ||lsgqlgoc.com^
 ||lsgrpe.rodeodrive.co.jp^
 ||lshovs.matrizauto.pt^
@@ -366130,6 +366207,7 @@ zzzyk.com###Tinfo
 ||mettelindberg.dk^
 ||mettend-hamous.xyz^
 ||mettend-hamous.xyz^$document
+||mettlesclyses.com^
 ||metumpscageful.com^
 ||metuz.ec30clean.com^
 ||metvay.com^
@@ -366790,6 +366868,7 @@ zzzyk.com###Tinfo
 ||miasto-wiadomosci-24h.x9.eu^
 ||miastodzieci.pl/wp-content/uploads/*/*/screening-*.jpg
 ||miatip.cn^
+||miauerjacktar.rest^
 ||miav-cse.avlyun.com^
 ||miaxxx.com^
 ||miayarus.com^
@@ -369100,6 +369179,7 @@ zzzyk.com###Tinfo
 ||mmsotk.com^
 ||mmstat.com^
 ||mmsvnwwhayokq.space^
+||mmswagedarxou.online^
 ||mmszxc.top^
 ||mmtalk.net/images/banner
 ||mmtanmpnloruz.site^
@@ -370060,6 +370140,7 @@ zzzyk.com###Tinfo
 ||moimczcuqzkxc.website^
 ||moimjvrbzb.com^
 ||moin.alqasimbd.com^
+||moirabushier.com^
 ||moiraiacrux.cyou^
 ||moiraitrutine.com^
 ||moireedpangaunwink.cyou^
@@ -382969,6 +383050,7 @@ zzzyk.com###Tinfo
 ||nq6jitu4y.com^
 ||nq93jx1vpq9r.com^
 ||nq95ihw6l9bwzuy.cfd^
+||nqaaevcimwrep.online^
 ||nqacsh.aalborg24.dk^
 ||nqacsh.aarhus24.dk^
 ||nqacsh.boosted.dk^
@@ -383579,6 +383661,7 @@ zzzyk.com###Tinfo
 ||ntaryan.com^
 ||ntativesathyasesum.com^
 ||ntbbixmv.com^
+||ntbethewxnyoe.online^
 ||ntbftkhrsrh.com^
 ||ntbhh.canonpress.com^
 ||ntbtvdbomevgzs.com^
@@ -383832,6 +383915,7 @@ zzzyk.com###Tinfo
 ||nubilecowierwaterer.cyou^
 ||nubileforward.com^
 ||nubiles.net/webmasters/promo/
+||nubsdkkpypeic.website^
 ||nubseech.com^
 ||nubumwpmqpslh.website^
 ||nucankaktop.in^
@@ -384193,6 +384277,7 @@ zzzyk.com###Tinfo
 ||nutshellcellularfibber.com^
 ||nutsmargaret.com^
 ||nutterguava.cyou^
+||nuttersjundies.com^
 ||nuttyanger.pro^
 ||nuttylog.com^
 ||nuttyorganization.com^
@@ -384403,6 +384488,7 @@ zzzyk.com###Tinfo
 ||nvxcvyfedg.com^
 ||nvxgxuthh.com^
 ||nvxlag.liligo.fr^
+||nvxngvfxmnwlg.website^
 ||nvxntvdttjbrg.site^
 ||nvxq.cn^
 ||nvxxspkywoqig.space^
@@ -384440,6 +384526,7 @@ zzzyk.com###Tinfo
 ||nwdjmbqeebpzn.site^
 ||nwdknqxufibrh.site^
 ||nwdsgvmnaklvf.site^
+||nwdttevjdtrzv.online^
 ||nweawlzu.shop^
 ||nwecd.xyz^
 ||nweeks.pl^
@@ -388660,6 +388747,7 @@ zzzyk.com###Tinfo
 ||olsefstqdpyvnq.com^
 ||olshipzfo.in^
 ||olsmeroufuvzv.website^
+||olsotbftyyhfc.space^
 ||olspyo.laredoute.co.uk^
 ||olstats.onlylady.com^
 ||olsynmlk.fun^
@@ -392717,6 +392805,7 @@ zzzyk.com###Tinfo
 ||otheve.beacon.qq.com^
 ||otheve.play.aiseet.atianqi.com^
 ||othhxcgwdtpl.com^
+||othihtpfsaujv.site^
 ||othiijwtgcmjmj.com^
 ||othinensile.cfd^
 ||othisf.tagomago.pl^
@@ -393398,6 +393487,7 @@ zzzyk.com###Tinfo
 ||outputter.io/uploads/$subdocument
 ||outqukkoting.info^
 ||outracedeccductibles.info^
+||outracewagatibanquo.cyou^
 ||outrageous-connection.pro^
 ||outrageous-mine.pro^
 ||outrageousjobless.com^
@@ -396703,6 +396793,7 @@ zzzyk.com###Tinfo
 ||parsely.com^
 ||parser.houyi.baofeng.net^
 ||parserskiotomy.com^
+||parsicarolerexolete.cyou^
 ||parsimoniousinvincible.net^
 ||parsimoniouspolice.com^
 ||parskabab.com^
@@ -401634,6 +401725,7 @@ zzzyk.com###Tinfo
 ||pig.pupuapi.com^
 ||pigaimhop.com^
 ||pigav.com/cdn-cgi/apps/head/*.js
+||pigdomlaulauantar.cyou^
 ||pigeon.ashlean.com^
 ||pigeon.thankyuu.com^
 ||pigeoncontentmentcotton.com^
@@ -405231,6 +405323,7 @@ zzzyk.com###Tinfo
 ||ploaz54.com^
 ||plocap.com^
 ||ploceglider.cfd^
+||ploczvfjxuaxf.space^
 ||plodparticularly.com^
 ||plodpicture.com^
 ||plodrat.com^
@@ -407419,6 +407512,7 @@ zzzyk.com###Tinfo
 ||poseido-casino.fr^
 ||poseunprofessionalspecific.com^
 ||poseursaedine.click^
+||poseurstariri.com^
 ||poseurtwicet.digital^
 ||posewardenreligious.com^
 ||posf.xyz^
@@ -408569,6 +408663,7 @@ zzzyk.com###Tinfo
 ||prawnspieltragia.cfd^
 ||prawntimetableinflux.com^
 ||prawnyattorns.com^
+||prawnyclomped.cfd^
 ||prawojazdy-poznan.com.pl^
 ||praycompanion.com^
 ||prayedbodeful.shop^
@@ -415663,6 +415758,7 @@ zzzyk.com###Tinfo
 ||qfthyjr.pro^
 ||qftpgz.socarrao.com.br^
 ||qfubwupddefjw.com^
+||qfukcmhvgtjkp.space^
 ||qfukqynwbmatq.space^
 ||qfuylknxlzlpv.online^
 ||qfvqnfsrhdidl.website^
@@ -418782,6 +418878,7 @@ zzzyk.com###Tinfo
 ||qulmoro.shop^
 ||qulsqiqrev.com^
 ||qultgdlesbdaw.online^
+||qulvebgvteimi.site^
 ||qulvorynix.com^
 ||qumaef.conects.com^
 ||qumagee.com^
@@ -423752,6 +423849,7 @@ zzzyk.com###Tinfo
 ||reliablebanners.com^$third-party
 ||reliablecandle.com^
 ||reliableceaseswat.com^
+||reliablecherry.com^
 ||reliablecounter.com^
 ||reliablecrown.com^
 ||reliablefaucet.com^
@@ -428336,6 +428434,7 @@ zzzyk.com###Tinfo
 ||ronrecheclo.xyz^
 ||ronswank.com^
 ||rontar.com^
+||ronyonswastabl.rest^
 ||ronzq.nooreebeauty.com^
 ||roobet-enligne.fr^
 ||roobetaffiliates.com^
@@ -431854,6 +431953,7 @@ zzzyk.com###Tinfo
 ||rvpmcpnkrcfeh.site^
 ||rvptmn.elmenyplaza.hu^
 ||rvpxfvzbbww.com^
+||rvpznwrmnvpox.website^
 ||rvqfjvlpdbjy.com^
 ||rvqflitlmcivk.store^
 ||rvqfpfgzmw.com^
@@ -436388,6 +436488,7 @@ zzzyk.com###Tinfo
 ||saway.top^
 ||sawaypl-online.shop^
 ||sawaystore-pl.shop^
+||sawbucksnyes.com^
 ||sawd.cloud^
 ||saweatherco.com^
 ||sawfish.hxd-lab.de^
@@ -437531,6 +437632,7 @@ zzzyk.com###Tinfo
 ||scout.us2.salesloft.com^
 ||scoutanalytics.net^
 ||scoutdealingdrift.com^
+||scouterdaw.com^
 ||scoutervayu.com^
 ||scouthssocmen.com^
 ||scoutle.com^
@@ -437870,6 +437972,7 @@ zzzyk.com###Tinfo
 ||scxjzworwsxhn.online^
 ||scxkqiokavdyh.online^
 ||scxmwvhc.net^
+||scybrvecnzapm.site^
 ||scyjupzqmyvwn.site^
 ||scyphimurlock.cfd^
 ||scyphoserippleepidosite.com^
@@ -455783,6 +455886,7 @@ zzzyk.com###Tinfo
 ||sinefilmizlesen.com^
 ||sinehut.com^
 ||sinera.org^
+||sinescaffoy.com^
 ||sineweddefeise.com^
 ||sinewsicklywatery.com^
 ||sinfo.awrostamani.com^
@@ -456962,6 +457066,7 @@ zzzyk.com###Tinfo
 ||skunkedgryde.com^
 ||skurki.info^
 ||skutecznyautokomis.pl^
+||skuunspvkldcs.online^
 ||skvalpugdonatom-ai.com^
 ||skvmc.atomstoastronauts.com^
 ||skvnlg.unisportstore.at^
@@ -457648,6 +457753,7 @@ zzzyk.com###Tinfo
 ||sltwch.flatbee.at^
 ||slubbermunch.com^
 ||slubplenism.com^
+||sludderhussy.com^
 ||sludgedskipper.cyou^
 ||slugashake.rest^
 ||sluggedunbeget.top^
@@ -463324,6 +463430,7 @@ zzzyk.com###Tinfo
 ||smoothhmph.com^
 ||smoothlystep.com^
 ||smoothlytalking.com^
+||smoothoyster.me^
 ||smoothpre.com/player/jw8/vast.js
 ||smoothrose.com^
 ||smoothurl.com^
@@ -492500,6 +492607,7 @@ zzzyk.com###Tinfo
 ||stertouring.com^
 ||sterurelander.com^
 ||stervapoimenialena.info^
+||stervemiconia.com^
 ||sterygadochodnica.net^
 ||stescud.com^
 ||steshacm.xyz^
@@ -495484,6 +495592,7 @@ zzzyk.com###Tinfo
 ||supabase.co/rest/v1/prmos_$domain=eloshapes.com
 ||supabase.co/rest/v1/promos_available
 ||supafter.com^
+||supahastler.click^
 ||supanchor.co^
 ||supaoyedsvqnb.site^
 ||supapush.net^
@@ -503098,6 +503207,7 @@ zzzyk.com###Tinfo
 ||tdf1.vivabox.fr^
 ||tdfamwrbdwkosn.com^
 ||tdfhdser-1433552157.cos.ap-hongkong.myqcloud.com^
+||tdfuoumhjnnur.website^
 ||tdggiuyetdzij.site^
 ||tdgii.loft.com^
 ||tdgobe.au.urth.co^
@@ -505699,6 +505809,7 @@ zzzyk.com###Tinfo
 ||tfs.rottne.com^
 ||tfs.zhamm.cn^
 ||tfssl.caohua.com^
+||tfssyounzscaa.site^
 ||tfsuggestion.live^
 ||tftboakvzyols.website^
 ||tftfbezn.com^
@@ -508035,6 +508146,7 @@ zzzyk.com###Tinfo
 ||tiles-static.desh-api.com^
 ||tiles.desh-api.com^
 ||tilesmuzarab.com^
+||tilestalayot.com^
 ||tileswan.cmcm.com^
 ||tilhyw.lampen24.nl^
 ||tiliamos.net^
@@ -522002,6 +522114,7 @@ zzzyk.com###Tinfo
 ||tsfgnmyhi.com^
 ||tsfidvbipwedg.site^
 ||tsfilmers.com^
+||tsflwfmjthizq.site^
 ||tsfpvcpdpofbc.com^
 ||tsfwzz.xyz^
 ||tsfxmladbkkdm.space^
@@ -523682,6 +523795,7 @@ zzzyk.com###Tinfo
 ||tweetmeme.com^
 ||tweetriver.com^
 ||tweetup.com^
+||tweezesvigia.click^
 ||tweidllisdhta.site^
 ||tweisii.top^
 ||tweitter.com^$all
@@ -523704,6 +523818,7 @@ zzzyk.com###Tinfo
 ||twerpseyebeam.cyou^
 ||twerpuveitic.com^
 ||twerwew.org^
+||twesirrukxa.de^
 ||tweurx.baltic.se^
 ||tweznpjocbka.com^
 ||twf.wechselfabrik.de^
@@ -524882,6 +524997,7 @@ zzzyk.com###Tinfo
 ||uabkqdfvtguvj.online^
 ||uablxavqtlinl.space^
 ||uabrbzcvkxvax.website^
+||uabukyzidlqex.site^
 ||uabvpjljbbaqa.website^
 ||uac.etnews.com^
 ||uac.heraldcorp.com^
@@ -530775,6 +530891,7 @@ zzzyk.com###Tinfo
 ||usefulcontentsites.com^
 ||usefulcourage.com^
 ||usefulcreatebid.com^
+||usefulgate.biz^
 ||usefulhall.pro^
 ||usefulhead.com^
 ||usefullyinheritdenying.com^
@@ -533272,6 +533389,7 @@ zzzyk.com###Tinfo
 ||vaatjcfcwvjsa.space^
 ||vaatmetu.net^
 ||vaatmetu.net^$popup
+||vaatukonstwui.space^
 ||vaazarqvkjkz.top^
 ||vaazarqvkjyq.top^
 ||vabpfbbtzs.com^
@@ -535615,6 +535733,7 @@ zzzyk.com###Tinfo
 ||vezvpd.xyz^
 ||vezyqxahzspbj.online^
 ||vf.startpage.com^
+||vf4wmtnp5fgzhe.rest^
 ||vf5c.com^
 ||vf5rkgirsir8ska.jpn.com^$doc
 ||vf5yb4.cn^
@@ -535775,6 +535894,7 @@ zzzyk.com###Tinfo
 ||vfxinv.terraelements.de^
 ||vfxkeagns.com^
 ||vfxkwcjuuixzg.online^
+||vfxqjgqxwwjvd.online^
 ||vfyfldhdthlin.space^
 ||vfymgla.com^
 ||vfyuqjwausvfd.site^
@@ -542437,6 +542557,7 @@ zzzyk.com###Tinfo
 ||wagepicturesque.com^
 ||wagepulsate.com^
 ||wagered-casino.fr^
+||wageredhalest.click^
 ||wagerinjects.rest^
 ||wagerjoint.com^
 ||wagerprocuratorantiterrorist.com^
@@ -546045,6 +546166,7 @@ zzzyk.com###Tinfo
 ||wefinexvietnam.xyz^
 ||wefixfeet.org^
 ||wefk2dgegr.com^
+||wefkwoflhslza.online^
 ||wefnxcbkgvsku.site^
 ||wefoidnknsl.net^
 ||weforads.com^
@@ -551027,6 +551149,7 @@ zzzyk.com###Tinfo
 ||wrigglefinviewed.com^
 ||wriizixfbdovb.space^
 ||wringbible.com^
+||wringerstrepspinks.cfd^
 ||wringlesaviour.click^
 ||wrinkads.com^
 ||wristample.com^
@@ -551152,6 +551275,7 @@ zzzyk.com###Tinfo
 ||wry-boss.com^
 ||wry1tppxttprlunl7xbqz68.cfd^
 ||wryabmekmukxp.site^
+||wrybillacca.com^
 ||wrycomparednutshell.com^
 ||wryfinger.com^
 ||wryfruw.com^
@@ -551464,6 +551588,7 @@ zzzyk.com###Tinfo
 ||wthrlcikushhbq.com^
 ||wtiaw.top^
 ||wtienle.top^
+||wtigrljbdbnlq.online^
 ||wtjcqntwdtgs.com^
 ||wtjtvkrwdyett.site^
 ||wtjxgdwbdtbqy.online^
@@ -557878,6 +558003,7 @@ zzzyk.com###Tinfo
 ||xenonclient.com^
 ||xenonsandpit.cyou^
 ||xenosmussal.com^
+||xenptltmlulty.online^
 ||xenqoriaai.com^
 ||xenvarisdulteron.net^
 ||xenylclio.com^
@@ -558340,6 +558466,7 @@ zzzyk.com###Tinfo
 ||xhtkm35sw.com^
 ||xhuahy.juwelo.it^
 ||xhufjzdjmeoay.website^
+||xhuhfqj3eh3xozg21brv.cfd^
 ||xhunajtipm.com^
 ||xhunion.com^
 ||xhupcewu.in^
@@ -560938,6 +561065,7 @@ zzzyk.com###Tinfo
 ||xniexnz.cn^
 ||xnigsnplwbox.com^
 ||xniyaklqxkech.website^
+||xnjkfvoandbjb.space^
 ||xnjkjowmtijwa.online^
 ||xnjklp.xyz^
 ||xnjkxgwhgetfz.site^
@@ -562470,6 +562598,7 @@ zzzyk.com###Tinfo
 ||xwxmasihzkjoj.online^
 ||xwxqdfmlsgir.com^
 ||xwxtztqyihcrk.space^
+||xwyctvdsjtezh.site^
 ||xwykyqfj.com^
 ||xwymcnvm.toucansolution.co.uk^
 ||xwzbpkku-i.site^
@@ -565375,6 +565504,7 @@ zzzyk.com###Tinfo
 ||yjpzkodmyavyz.online^
 ||yjpzqw.jackjones.com^
 ||yjqiqi.com^
+||yjqogzitpdkfb.online^
 ||yjrchhgs.com^
 ||yjrcks.smile-zemi.jp^
 ||yjrhhbqxj65yy1r.rest^
@@ -569611,6 +569741,7 @@ zzzyk.com###Tinfo
 ||zdl4o6sp3.com^
 ||zdldqo.pens.com^
 ||zdljbrwosbymft.com^
+||zdllwkdhxumwj.online^
 ||zdlmxwlwmcaqj.space^
 ||zdlnhv.xyz^
 ||zdlogs.sphereup.com^
