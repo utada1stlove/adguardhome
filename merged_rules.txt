@@ -47,7 +47,7 @@
 # Expires: 1 hour
 # Repo URL: https://github.com/zimoadmin/adgrule
 # Title: AdGuard、AdGuardHome广告过滤规则合并/去重 - all.txt
-# Update time: 2026-12-31 03:56:42
+# Update time: 2026-12-31 08:43:58
 # 免责声明，维护不易，有问题联系，Q2114408211
 # 每小时同步一次、如有误杀、请手动解除
 ### Donate: https://github.com/sponsors/crazy-max ; https://www.paypal.me/crazyws
@@ -60173,9 +60173,7 @@ aii.sh,lnbz.la,oii.la,tpi.li$$script:contains(/checkAdblockUser|AdBlockCheck|\.o
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(aeld, DOMContentLoaded, please_disable_adblock)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rmnt, script, /dd133\.com\/vignette\.min\.js/)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(rmnt, script, ;break;case)
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##+js(trusted-prevent-dom-bypass, Node.prototype.appendChild, Element.prototype.getComputedStyle)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##^script:has-text(;break;case)
-aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com##a[href][target="_blank"]:style(visibility: hidden)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#+js(acs, EventTarget.prototype.addEventListener, delete window)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#+js(no-fetch-if, googlesyndication)
 aii.sh,lnbzi.com,clksz.com,tpi.li,oii.la,srnky.com#@#+js(remove-node-text, script, /adb_detected|AdBlockCheck|;break;case \$\./i)
@@ -63025,6 +63023,7 @@ autoevolution.com##.ad_adc
 autoevolution.com##.modeladmid
 autoevolution.com##div[id^="morescroll_"] > div.nxart > div:has(> a[rel="nofollow noopener"])
 autoevolution.com##div[style="min-height:185px"]
+autoevolution.com#$#body[style^="padding-bottom:"] { padding-bottom: 0 !important; }
 autoevolution.com#?#.mgtop_20.nxart:contains(#ad)
 autoevolution.com#?#.mgtop_20.nxart:has-text(#ad)
 autoexperience.de##body > div.ui-page > br:first-child
@@ -68602,8 +68601,8 @@ clk.ink,123link.pro##.box-main > .banner > .banner-inner
 clk.kim#%#//scriptlet('prevent-window-open')
 clk.wiki,clk.ink#%#//scriptlet("prevent-window-open")
 clkmein.com##body > div[style^="height:90px;width:100%;"]
-clksz.com#%#(function(){var Z=Object.defineProperty;function K(k){return k==='addEventListener'||k==='app_vars'||k==='blurred'}function B(o,k,d){try{if(d&&typeof d.get==='function'&&K(k)){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}return Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}return Z(o,k,d)}function U(o,k){try{var d=Object.getOwnPropertyDescriptor(o,k);if(d&&d.get){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}}Object.defineProperty=function(o,k,d){return B(o,k,d)};U(EventTarget.prototype,'addEventListener');U(window,'addEventListener');U(document,'addEventListener');U(window,'app_vars');U(window,'blurred');var IW=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'naturalWidth'),IG=IW&&IW.get;function IX(u){u=String(u||'');return u.indexOf('google-analytics.com/analytics.js')>=0||u.indexOf('googletagmanager.com/gtag/js')>=0||u.indexOf('googletagmanager.com/gtm.js')>=0||u.indexOf('ajax.googleapis.com/')>=0||u.indexOf('cdnjs.cloudflare.com/')>=0}if(IG){Object.defineProperty(HTMLImageElement.prototype,'naturalWidth',{configurable:true,enumerable:IW.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return IG.call(this)}})}var H=['pagead2.googlesyndication.com','securepubads.g.doubleclick.net','www.googletagservices.com','s.amazon-adsystem.com','www.googleadservices.com','js-sec.indexww.com','cdn.taboola.com','srv.buysellads.com','cdn.carbonads.com','ads.themoneytizer.com','hb.undertone.com','cdn.intergient.com','player.aniview.com','scripts.mediavine.com','cdn.pixfuture.com'];function A(u){u=String(u||'');for(var i=0;i<H.length;i++){if(u.indexOf(H[i])>=0)return true}return false}var F=window.fetch,O=Object.create({type:'opaque'}),RO=null;function FO(){if(!RO){RO=F.call(window,'https://www.gstatic.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;throw new Error('not opaque')}).catch(function(){return F.call(window,'https://ajax.googleapis.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;return O}).catch(function(){return O})})}return RO}window.fetch=function(input,init){var u=typeof input==='string'?input:(input&&input.url)||String(input);if(A(u)){if(init&&init.cache==='no-store')return FO();return Promise.resolve(new Response('',{status:200}))}return F.apply(this,arguments)};function V(e,m){e.style.setProperty('display','block','important');e.style.setProperty('visibility','visible','important');e.style.setProperty('opacity','1','important');e.style.setProperty('content-visibility','visible','important');e.style.setProperty('min-height',m+'px','important');e.style.setProperty('min-width',m+'px','important')}function D(s){for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=48&&c<=57)return true}return false}function AD(x){if(!x)return false;if(x==='ads-banner'||x==='adsbox'||x==='ad-container'||x==='sponsor-ad'||x==='google-ads'||x==='advertisement'||x==='banner-ad'||x==='textads'||x==='banner-ads'||x==='banner_ads'||x==='ad-unit'||x==='ad-zone'||x==='ad-space')return true;if(D(x)&&(x.indexOf('promo')>=0||x.indexOf('sponsor')>=0||x.indexOf('banner')>=0||x.indexOf('advert')>=0))return true;return false}function C(s){if(!s)return false;var t=String(s).toLowerCase().split(' ');for(var i=0;i<t.length;i++){if(AD(t[i]))return true}return false}function SC(e){try{var t=String(e.className||'').split(' '),k=[];for(var i=0;i<t.length;i++){var x=t[i];if(x&&!AD(x.toLowerCase()))k.push(x)}e.className=k.join(' ')}catch(e){}}function MF(w){try{if(!w||!w.Object)return;var g=w.Object.getOwnPropertyDescriptor;if(!g)return;w.Object.getOwnPropertyDescriptor=function(o,k){var d=g.call(w.Object,o,k);try{if(d&&typeof d.get==='function'){if(K(k)){var v;try{v=d.get.call(o)}catch(e){}return {value:v,writable:true,configurable:true,enumerable:d.enumerable===true}}if(k==='naturalWidth'||k==='naturalHeight'){var ng=d.get;return {configurable:d.configurable===true,enumerable:d.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return ng.call(this)}}}}}catch(e){}return d}}catch(e){}}function MN(n){try{if(n&&n.nodeType===1&&n.tagName==='IFRAME')MF(n.contentWindow)}catch(e){}}function MA(a){for(var i=0;i<a.length;i++)MN(a[i])}function HI(p,n){try{var f=p[n];if(typeof f!=='function')return;p[n]=function(){var r=f.apply(this,arguments);MA(arguments);return r}}catch(e){}}HI(Node.prototype,'insertBefore');HI(Node.prototype,'replaceChild');HI(Element.prototype,'append');HI(Element.prototype,'prepend');HI(Element.prototype,'before');HI(Element.prototype,'after');HI(Element.prototype,'replaceWith');HI(Element.prototype,'replaceChildren');HI(Element.prototype,'insertAdjacentElement');HI(CharacterData.prototype,'before');HI(CharacterData.prototype,'after');HI(CharacterData.prototype,'replaceWith');HI(Document.prototype,'append');HI(Document.prototype,'prepend');HI(Document.prototype,'replaceChildren');HI(DocumentFragment.prototype,'append');HI(DocumentFragment.prototype,'prepend');HI(DocumentFragment.prototype,'replaceChildren');HI(Range.prototype,'insertNode');var N=Node.prototype.appendChild;Node.prototype.appendChild=function(child){try{if(child&&child.nodeType===1){var tag=child.tagName;if(tag==='LINK'&&child.rel==='preload'&&child.as==='script'&&A(child.href)){var l=child;setTimeout(function(){try{if(typeof l.onload==='function')l.onload.call(l)}catch(e){}},0);return child}if(tag==='IMG'&&this.nodeType===1&&this.tagName==='A'&&this.target==='_blank'&&!this.isConnected){var ah=String(this.getAttribute('href')||this.href||'');if(ah.indexOf('http://')===0||ah.indexOf('https://')===0)this.removeAttribute('target')}if(tag==='DIV'){try{if(child.classList&&child.classList.contains('banner-inner'))child.classList.remove('banner-inner')}catch(e){}var cls=String(child.className||'');if(child.id==='ad-banner'){V(child,5)}else if(child.style.display==='none'&&C(cls)){SC(child)}else if(!child.style.display&&C(cls)){V(child,40)}}}}catch(e){}var r=N.apply(this,arguments);MN(child);return r};function SI(im){try{if(im.parentNode)im.parentNode.removeChild(im)}catch(e){}}var AC=false;function HA(){if(!AC&&document.body){try{var as=document.getElementsByTagName('a');for(var j=as.length-1;j>=0;j--){var l=as[j],h2=String(l.getAttribute('href')||'');if(h2.indexOf('https://tryedesign.com/')===0||h2.indexOf('https://rvpaste.com')===0){var ai=l.querySelectorAll('img');for(var k=0;k<ai.length;k++)SI(ai[k]);if(l.parentNode)l.parentNode.removeChild(l)}}}catch(e){}try{var inn=document.getElementsByClassName('banner-inner');while(inn.length){var n=inn[0],ii=n.querySelectorAll('img');for(var m=0;m<ii.length;m++)SI(ii[m]);if(n.parentNode)n.parentNode.removeChild(n);else break}}catch(e){}}try{var b=document.querySelector('.banner.banner-captcha');if(b){b.style.setProperty('display','block','important');b.style.setProperty('visibility','hidden','important');b.style.setProperty('position','absolute','important');b.style.setProperty('left','-9999px','important');b.style.setProperty('top','0','important');b.style.setProperty('height','30px','important');b.style.setProperty('min-height','30px','important');if(!b.firstElementChild){var sp=document.createElement('span');sp.setAttribute('style','display:block;width:1px;height:1px');b.appendChild(sp)}}}catch(e){}}var GT=Document.prototype.getElementsByTagName;Document.prototype.getElementsByTagName=function(n){if(String(n).toLowerCase()==='img')HA();return GT.apply(this,arguments)};HA();function P(){try{HA();AC=true;var a=document.getElementById('ad-banner');if(a)V(a,5)}catch(e){}}document.addEventListener('DOMContentLoaded',P,true);try{var MO=new MutationObserver(function(){HA()});MO.observe(document,{childList:true,subtree:true})}catch(e){}})();
-clksz.com#%#//scriptlet("trusted-create-element", "head", "script", "", "(function(){var Z=Object.defineProperty;function K(k){return k==='addEventListener'||k==='app_vars'||k==='blurred'}function B(o,k,d){try{if(d&&typeof d.get==='function'&&K(k)){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}return Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}return Z(o,k,d)}function U(o,k){try{var d=Object.getOwnPropertyDescriptor(o,k);if(d&&d.get){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}}Object.defineProperty=function(o,k,d){return B(o,k,d)};U(EventTarget.prototype,'addEventListener');U(window,'addEventListener');U(document,'addEventListener');U(window,'app_vars');U(window,'blurred');var IW=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'naturalWidth'),IG=IW&&IW.get;function IX(u){u=String(u||'');return u.indexOf('google-analytics.com/analytics.js')>=0||u.indexOf('googletagmanager.com/gtag/js')>=0||u.indexOf('googletagmanager.com/gtm.js')>=0||u.indexOf('ajax.googleapis.com/')>=0||u.indexOf('cdnjs.cloudflare.com/')>=0}if(IG){Object.defineProperty(HTMLImageElement.prototype,'naturalWidth',{configurable:true,enumerable:IW.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return IG.call(this)}})}var H=['pagead2.googlesyndication.com','securepubads.g.doubleclick.net','www.googletagservices.com','s.amazon-adsystem.com','www.googleadservices.com','js-sec.indexww.com','cdn.taboola.com','srv.buysellads.com','cdn.carbonads.com','ads.themoneytizer.com','hb.undertone.com','cdn.intergient.com','player.aniview.com','scripts.mediavine.com','cdn.pixfuture.com'];function A(u){u=String(u||'');for(var i=0;i<H.length;i++){if(u.indexOf(H[i])>=0)return true}return false}var F=window.fetch,O=Object.create({type:'opaque'}),RO=null;function FO(){if(!RO){RO=F.call(window,'https://www.gstatic.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;throw new Error('not opaque')}).catch(function(){return F.call(window,'https://ajax.googleapis.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;return O}).catch(function(){return O})})}return RO}window.fetch=function(input,init){var u=typeof input==='string'?input:(input&&input.url)||String(input);if(A(u)){if(init&&init.cache==='no-store')return FO();return Promise.resolve(new Response('',{status:200}))}return F.apply(this,arguments)};function V(e,m){e.style.setProperty('display','block','important');e.style.setProperty('visibility','visible','important');e.style.setProperty('opacity','1','important');e.style.setProperty('content-visibility','visible','important');e.style.setProperty('min-height',m+'px','important');e.style.setProperty('min-width',m+'px','important')}function D(s){for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=48&&c<=57)return true}return false}function AD(x){if(!x)return false;if(x==='ads-banner'||x==='adsbox'||x==='ad-container'||x==='sponsor-ad'||x==='google-ads'||x==='advertisement'||x==='banner-ad'||x==='textads'||x==='banner-ads'||x==='banner_ads'||x==='ad-unit'||x==='ad-zone'||x==='ad-space')return true;if(D(x)&&(x.indexOf('promo')>=0||x.indexOf('sponsor')>=0||x.indexOf('banner')>=0||x.indexOf('advert')>=0))return true;return false}function C(s){if(!s)return false;var t=String(s).toLowerCase().split(' ');for(var i=0;i<t.length;i++){if(AD(t[i]))return true}return false}function SC(e){try{var t=String(e.className||'').split(' '),k=[];for(var i=0;i<t.length;i++){var x=t[i];if(x&&!AD(x.toLowerCase()))k.push(x)}e.className=k.join(' ')}catch(e){}}function MF(w){try{if(!w||!w.Object)return;var g=w.Object.getOwnPropertyDescriptor;if(!g)return;w.Object.getOwnPropertyDescriptor=function(o,k){var d=g.call(w.Object,o,k);try{if(d&&typeof d.get==='function'){if(K(k)){var v;try{v=d.get.call(o)}catch(e){}return {value:v,writable:true,configurable:true,enumerable:d.enumerable===true}}if(k==='naturalWidth'||k==='naturalHeight'){var ng=d.get;return {configurable:d.configurable===true,enumerable:d.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return ng.call(this)}}}}}catch(e){}return d}}catch(e){}}function MN(n){try{if(n&&n.nodeType===1&&n.tagName==='IFRAME')MF(n.contentWindow)}catch(e){}}function MA(a){for(var i=0;i<a.length;i++)MN(a[i])}function HI(p,n){try{var f=p[n];if(typeof f!=='function')return;p[n]=function(){var r=f.apply(this,arguments);MA(arguments);return r}}catch(e){}}HI(Node.prototype,'insertBefore');HI(Node.prototype,'replaceChild');HI(Element.prototype,'append');HI(Element.prototype,'prepend');HI(Element.prototype,'before');HI(Element.prototype,'after');HI(Element.prototype,'replaceWith');HI(Element.prototype,'replaceChildren');HI(Element.prototype,'insertAdjacentElement');HI(CharacterData.prototype,'before');HI(CharacterData.prototype,'after');HI(CharacterData.prototype,'replaceWith');HI(Document.prototype,'append');HI(Document.prototype,'prepend');HI(Document.prototype,'replaceChildren');HI(DocumentFragment.prototype,'append');HI(DocumentFragment.prototype,'prepend');HI(DocumentFragment.prototype,'replaceChildren');HI(Range.prototype,'insertNode');var N=Node.prototype.appendChild;Node.prototype.appendChild=function(child){try{if(child&&child.nodeType===1){var tag=child.tagName;if(tag==='LINK'&&child.rel==='preload'&&child.as==='script'&&A(child.href)){var l=child;setTimeout(function(){try{if(typeof l.onload==='function')l.onload.call(l)}catch(e){}},0);return child}if(tag==='IMG'&&this.nodeType===1&&this.tagName==='A'&&this.target==='_blank'&&!this.isConnected){var ah=String(this.getAttribute('href')||this.href||'');if(ah.indexOf('http://')===0||ah.indexOf('https://')===0)this.removeAttribute('target')}if(tag==='DIV'){try{if(child.classList&&child.classList.contains('banner-inner'))child.classList.remove('banner-inner')}catch(e){}var cls=String(child.className||'');if(child.id==='ad-banner'){V(child,5)}else if(child.style.display==='none'&&C(cls)){SC(child)}else if(!child.style.display&&C(cls)){V(child,40)}}}}catch(e){}var r=N.apply(this,arguments);MN(child);return r};function SI(im){try{if(im.parentNode)im.parentNode.removeChild(im)}catch(e){}}var AC=false;function HA(){if(!AC&&document.body){try{var as=document.getElementsByTagName('a');for(var j=as.length-1;j>=0;j--){var l=as[j],h2=String(l.getAttribute('href')||'');if(h2.indexOf('https://tryedesign.com/')===0||h2.indexOf('https://rvpaste.com')===0){var ai=l.querySelectorAll('img');for(var k=0;k<ai.length;k++)SI(ai[k]);if(l.parentNode)l.parentNode.removeChild(l)}}}catch(e){}try{var inn=document.getElementsByClassName('banner-inner');while(inn.length){var n=inn[0],ii=n.querySelectorAll('img');for(var m=0;m<ii.length;m++)SI(ii[m]);if(n.parentNode)n.parentNode.removeChild(n);else break}}catch(e){}}try{var b=document.querySelector('.banner.banner-captcha');if(b){b.style.setProperty('display','block','important');b.style.setProperty('visibility','hidden','important');b.style.setProperty('position','absolute','important');b.style.setProperty('left','-9999px','important');b.style.setProperty('top','0','important');b.style.setProperty('height','30px','important');b.style.setProperty('min-height','30px','important');if(!b.firstElementChild){var sp=document.createElement('span');sp.setAttribute('style','display:block;width:1px;height:1px');b.appendChild(sp)}}}catch(e){}}var GT=Document.prototype.getElementsByTagName;Document.prototype.getElementsByTagName=function(n){if(String(n).toLowerCase()==='img')HA();return GT.apply(this,arguments)};HA();function P(){try{HA();AC=true;var a=document.getElementById('ad-banner');if(a)V(a,5)}catch(e){}}document.addEventListener('DOMContentLoaded',P,true);try{var MO=new MutationObserver(function(){HA()});MO.observe(document,{childList:true,subtree:true})}catch(e){}})();")
+clksz.com#%#(function(){var Z=Object.defineProperty;function K(k){return k==='addEventListener'||k==='app_vars'||k==='blurred'}function B(o,k,d){try{if(d&&typeof d.get==='function'&&K(k)){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}return Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}return Z(o,k,d)}function U(o,k){try{var d=Object.getOwnPropertyDescriptor(o,k);if(d&&d.get){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}}Object.defineProperty=function(o,k,d){return B(o,k,d)};U(EventTarget.prototype,'addEventListener');U(window,'addEventListener');U(document,'addEventListener');U(window,'app_vars');U(window,'blurred');var IW=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'naturalWidth'),IG=IW&&IW.get;function IX(u){u=String(u||'');return u.indexOf('google-analytics.com')>=0||u.indexOf('googletagmanager.com')>=0||u.indexOf('ajax.googleapis.com/')>=0||u.indexOf('cdnjs.cloudflare.com/')>=0}if(IG){Object.defineProperty(HTMLImageElement.prototype,'naturalWidth',{configurable:true,enumerable:IW.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return IG.call(this)}})}var H=['pagead2.googlesyndication.com','securepubads.g.doubleclick.net','www.googletagservices.com','s.amazon-adsystem.com','www.googleadservices.com','js-sec.indexww.com','cdn.taboola.com','srv.buysellads.com','cdn.carbonads.com','ads.themoneytizer.com','hb.undertone.com','cdn.intergient.com','player.aniview.com','scripts.mediavine.com','cdn.pixfuture.com','cdn.permutive.com','ads.adthrive.com','static.criteo.net','monu.delivery','served-by.pixfuture.com','ads.viralize.tv','ads.blogherads.com','cdn.adligature.com','a.teads.tv','cdn.brandmetrics.com','acdn.adnxs.com','ads.vidoomy.com'];function A(u){u=String(u||'');for(var i=0;i<H.length;i++){if(u.indexOf(H[i])>=0)return true}return false}function EP(u){u=String(u||'');if(u.indexOf('http://')!==0&&u.indexOf('https://')!==0)return false;try{if(u.indexOf(location.origin+'/')===0)return false}catch(e){}return true}var F=window.fetch,O=Object.create({type:'opaque'}),RO=null;function FO(){if(!RO){RO=F.call(window,'https://www.gstatic.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;throw new Error('not opaque')}).catch(function(){return F.call(window,'https://ajax.googleapis.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;return O}).catch(function(){return O})})}return RO}function IA(u){try{var b=String(u||'').split('?')[0].split('#')[0];if(!b)return false;var ts=['script','img'];for(var t=0;t<2;t++){var es=document.getElementsByTagName(ts[t]);for(var i=0;i<es.length;i++){var s=String(es[i].src||'').split('?')[0].split('#')[0];if(s&&s===b)return true}}}catch(e){}return false}function PI(n){if(!n)return false;if(n.mode!=='no-cors'||n.cache!=='no-store'||n.credentials!=='omit')return false;if(n.method&&String(n.method).toUpperCase()!=='GET')return false;return true}window.fetch=function(input,init){var u=typeof input==='string'?input:(input&&input.url)||String(input);if(!IA(u)&&(A(u)||PI(init))){if(init&&init.cache==='no-store')return FO();return Promise.resolve(new Response('',{status:200}))}return F.apply(this,arguments)};function Q(e,p,v){e.style.setProperty(p,v,'important')}function V(e,m){Q(e,'display','block');Q(e,'visibility','visible');Q(e,'opacity','1');Q(e,'content-visibility','visible');Q(e,'min-height',m+'px');Q(e,'min-width',m+'px')}function D(s){for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=48&&c<=57)return true}return false}function AD(x){if(!x)return false;if((' ads-banner adsbox ad-container sponsor-ad google-ads advertisement banner-ad textads banner-ads banner_ads ad-unit ad-zone ad-space ').indexOf(' '+x+' ')>=0)return true;if(D(x)&&(x.indexOf('promo')>=0||x.indexOf('sponsor')>=0||x.indexOf('banner')>=0||x.indexOf('advert')>=0))return true;return false}function C(s){if(!s)return false;var t=String(s).toLowerCase().split(' ');for(var i=0;i<t.length;i++){if(AD(t[i]))return true}return false}function SC(e){try{var t=String(e.className||'').split(' '),k=[];for(var i=0;i<t.length;i++){var x=t[i];if(x&&!AD(x.toLowerCase()))k.push(x)}e.className=k.join(' ')}catch(e){}}function MF(w){try{if(!w||!w.Object)return;var g=w.Object.getOwnPropertyDescriptor;if(!g)return;w.Object.getOwnPropertyDescriptor=function(o,k){var d=g.call(w.Object,o,k);try{if(d&&typeof d.get==='function'){if(K(k)){var v;try{v=d.get.call(o)}catch(e){}return {value:v,writable:true,configurable:true,enumerable:d.enumerable===true}}if(k==='naturalWidth'||k==='naturalHeight'){var ng=d.get;return {configurable:d.configurable===true,enumerable:d.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return ng.call(this)}}}}}catch(e){}return d}}catch(e){}}function MN(n){try{if(n&&n.nodeType===1&&n.tagName==='IFRAME')MF(n.contentWindow)}catch(e){}}function MA(a){for(var i=0;i<a.length;i++)MN(a[i])}function HI(p,n){try{var f=p[n];if(typeof f!=='function')return;p[n]=function(){var r=f.apply(this,arguments);MA(arguments);return r}}catch(e){}}HI(Node.prototype,'insertBefore');HI(Node.prototype,'replaceChild');HI(Element.prototype,'append');HI(Element.prototype,'prepend');HI(Element.prototype,'before');HI(Element.prototype,'after');HI(Element.prototype,'replaceWith');HI(Element.prototype,'replaceChildren');HI(Element.prototype,'insertAdjacentElement');HI(CharacterData.prototype,'before');HI(CharacterData.prototype,'after');HI(CharacterData.prototype,'replaceWith');HI(Document.prototype,'append');HI(Document.prototype,'prepend');HI(Document.prototype,'replaceChildren');HI(DocumentFragment.prototype,'append');HI(DocumentFragment.prototype,'prepend');HI(DocumentFragment.prototype,'replaceChildren');HI(Range.prototype,'insertNode');var N=Node.prototype.appendChild;Node.prototype.appendChild=function(child){try{if(child&&child.nodeType===1){var tag=child.tagName;if(tag==='LINK'&&child.rel==='preload'&&child.as==='script'&&(A(child.href)||EP(child.href))){var l=child;setTimeout(function(){try{if(typeof l.onload==='function')l.onload.call(l)}catch(e){}},0);return child}if(tag==='IMG'&&this.nodeType===1&&this.tagName==='A'&&this.target==='_blank'&&!this.isConnected){var ah=String(this.getAttribute('href')||this.href||'');if(ah.indexOf('http://')===0||ah.indexOf('https://')===0)this.removeAttribute('target')}if(tag==='DIV'){try{if(child.classList&&child.classList.contains('banner-inner'))child.classList.remove('banner-inner')}catch(e){}var cls=String(child.className||'');if(child.id==='ad-banner'){V(child,5)}else if(child.style.display==='none'&&C(cls)){SC(child)}else if(!child.style.display&&C(cls)){V(child,40)}}}}catch(e){}var r=N.apply(this,arguments);MN(child);return r};function SI(im){try{if(im.parentNode)im.parentNode.removeChild(im)}catch(e){}}function IS(u){try{if(!u)return true;var a=document.createElement('a');a.href=u;var h=String(a.hostname||'').toLowerCase();if(!h)return true;if(h===String(location.hostname||'').toLowerCase())return true;if(h==='clksz.com'||h.endsWith('.clksz.com'))return true;var D=['google.com','gstatic.com','googleapis.com','recaptcha.net','googletagmanager.com','google-analytics.com','cloudflare.com','cloudflareinsights.com','hcaptcha.com','jsdelivr.net','jquery.com','unpkg.com','bootstrapcdn.com','maxcdn.com','fontawesome.com','facebook.net','twitter.com','telegram.org','antiadblockcore.com','allvideoapp.com'];for(var i=0;i<D.length;i++){var d=D[i];if(h===d||h.endsWith('.'+d))return true}}catch(e){}return false}function RA(){try{var ss=document.getElementsByTagName('script');for(var i=ss.length-1;i>=0;i--){var el=ss[i],src=String(el.src||'');if(!src||el.integrity)continue;var ty=String(el.type||'').toLowerCase();if(ty&&ty!=='module'&&ty!=='text/javascript'&&ty!=='application/javascript'&&ty!=='application/x-javascript'&&ty!=='text/ecmascript'&&ty!=='application/ecmascript')continue;if(!IS(src)&&el.parentNode)el.parentNode.removeChild(el)}}catch(e){}}var AC=false;function HA(){if(!AC){RA();if(document.body){try{var as=document.getElementsByTagName('a');for(var j=as.length-1;j>=0;j--){var l=as[j],h2=String(l.getAttribute('href')||'');if(h2.indexOf('https://tryedesign.com/')===0||h2.indexOf('https://rvpaste.com')===0){var ai=l.querySelectorAll('img');for(var k=0;k<ai.length;k++)SI(ai[k]);if(l.parentNode)l.parentNode.removeChild(l)}}}catch(e){}try{var inn=document.getElementsByClassName('banner-inner');while(inn.length){var n=inn[0],ii=n.querySelectorAll('img');for(var m=0;m<ii.length;m++)SI(ii[m]);if(n.parentNode)n.parentNode.removeChild(n);else break}}catch(e){}}}try{var b=document.querySelector('.banner.banner-captcha');if(b){Q(b,'display','block');Q(b,'visibility','hidden');Q(b,'position','absolute');Q(b,'left','-9999px');Q(b,'top','0');Q(b,'height','30px');Q(b,'min-height','30px');if(!b.firstElementChild){var sp=document.createElement('span');sp.setAttribute('style','display:block;width:1px;height:1px');b.appendChild(sp)}}}catch(e){}}var GT=Document.prototype.getElementsByTagName;Document.prototype.getElementsByTagName=function(n){if(String(n).toLowerCase()==='img')HA();return GT.apply(this,arguments)};HA();function P(){try{HA();AC=true;var a=document.getElementById('ad-banner');if(a)V(a,5)}catch(e){}}document.addEventListener('DOMContentLoaded',P,true);try{var MO=new MutationObserver(function(){HA()});MO.observe(document,{childList:true,subtree:true})}catch(e){}})();
+clksz.com#%#//scriptlet("trusted-create-element", "head", "script", "", "(function(){var Z=Object.defineProperty;function K(k){return k==='addEventListener'||k==='app_vars'||k==='blurred'}function B(o,k,d){try{if(d&&typeof d.get==='function'&&K(k)){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}return Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}return Z(o,k,d)}function U(o,k){try{var d=Object.getOwnPropertyDescriptor(o,k);if(d&&d.get){var v;try{v=d.get.call(o)}catch(e){}if(typeof v==='undefined'){try{v=o[k]}catch(e){}}Z(o,k,{value:v,writable:true,configurable:true,enumerable:d.enumerable===true})}}catch(e){}}Object.defineProperty=function(o,k,d){return B(o,k,d)};U(EventTarget.prototype,'addEventListener');U(window,'addEventListener');U(document,'addEventListener');U(window,'app_vars');U(window,'blurred');var IW=Object.getOwnPropertyDescriptor(HTMLImageElement.prototype,'naturalWidth'),IG=IW&&IW.get;function IX(u){u=String(u||'');return u.indexOf('google-analytics.com')>=0||u.indexOf('googletagmanager.com')>=0||u.indexOf('ajax.googleapis.com/')>=0||u.indexOf('cdnjs.cloudflare.com/')>=0}if(IG){Object.defineProperty(HTMLImageElement.prototype,'naturalWidth',{configurable:true,enumerable:IW.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return IG.call(this)}})}var H=['pagead2.googlesyndication.com','securepubads.g.doubleclick.net','www.googletagservices.com','s.amazon-adsystem.com','www.googleadservices.com','js-sec.indexww.com','cdn.taboola.com','srv.buysellads.com','cdn.carbonads.com','ads.themoneytizer.com','hb.undertone.com','cdn.intergient.com','player.aniview.com','scripts.mediavine.com','cdn.pixfuture.com','cdn.permutive.com','ads.adthrive.com','static.criteo.net','monu.delivery','served-by.pixfuture.com','ads.viralize.tv','ads.blogherads.com','cdn.adligature.com','a.teads.tv','cdn.brandmetrics.com','acdn.adnxs.com','ads.vidoomy.com'];function A(u){u=String(u||'');for(var i=0;i<H.length;i++){if(u.indexOf(H[i])>=0)return true}return false}function EP(u){u=String(u||'');if(u.indexOf('http://')!==0&&u.indexOf('https://')!==0)return false;try{if(u.indexOf(location.origin+'/')===0)return false}catch(e){}return true}var F=window.fetch,O=Object.create({type:'opaque'}),RO=null;function FO(){if(!RO){RO=F.call(window,'https://www.gstatic.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;throw new Error('not opaque')}).catch(function(){return F.call(window,'https://ajax.googleapis.com/generate_204',{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(r){if(r&&r.type==='opaque')return r;return O}).catch(function(){return O})})}return RO}function IA(u){try{var b=String(u||'').split('?')[0].split('#')[0];if(!b)return false;var ts=['script','img'];for(var t=0;t<2;t++){var es=document.getElementsByTagName(ts[t]);for(var i=0;i<es.length;i++){var s=String(es[i].src||'').split('?')[0].split('#')[0];if(s&&s===b)return true}}}catch(e){}return false}function PI(n){if(!n)return false;if(n.mode!=='no-cors'||n.cache!=='no-store'||n.credentials!=='omit')return false;if(n.method&&String(n.method).toUpperCase()!=='GET')return false;return true}window.fetch=function(input,init){var u=typeof input==='string'?input:(input&&input.url)||String(input);if(!IA(u)&&(A(u)||PI(init))){if(init&&init.cache==='no-store')return FO();return Promise.resolve(new Response('',{status:200}))}return F.apply(this,arguments)};function Q(e,p,v){e.style.setProperty(p,v,'important')}function V(e,m){Q(e,'display','block');Q(e,'visibility','visible');Q(e,'opacity','1');Q(e,'content-visibility','visible');Q(e,'min-height',m+'px');Q(e,'min-width',m+'px')}function D(s){for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=48&&c<=57)return true}return false}function AD(x){if(!x)return false;if((' ads-banner adsbox ad-container sponsor-ad google-ads advertisement banner-ad textads banner-ads banner_ads ad-unit ad-zone ad-space ').indexOf(' '+x+' ')>=0)return true;if(D(x)&&(x.indexOf('promo')>=0||x.indexOf('sponsor')>=0||x.indexOf('banner')>=0||x.indexOf('advert')>=0))return true;return false}function C(s){if(!s)return false;var t=String(s).toLowerCase().split(' ');for(var i=0;i<t.length;i++){if(AD(t[i]))return true}return false}function SC(e){try{var t=String(e.className||'').split(' '),k=[];for(var i=0;i<t.length;i++){var x=t[i];if(x&&!AD(x.toLowerCase()))k.push(x)}e.className=k.join(' ')}catch(e){}}function MF(w){try{if(!w||!w.Object)return;var g=w.Object.getOwnPropertyDescriptor;if(!g)return;w.Object.getOwnPropertyDescriptor=function(o,k){var d=g.call(w.Object,o,k);try{if(d&&typeof d.get==='function'){if(K(k)){var v;try{v=d.get.call(o)}catch(e){}return {value:v,writable:true,configurable:true,enumerable:d.enumerable===true}}if(k==='naturalWidth'||k==='naturalHeight'){var ng=d.get;return {configurable:d.configurable===true,enumerable:d.enumerable===true,get:function(){try{if(IX(this.currentSrc||this.src))return 0}catch(e){}return ng.call(this)}}}}}catch(e){}return d}}catch(e){}}function MN(n){try{if(n&&n.nodeType===1&&n.tagName==='IFRAME')MF(n.contentWindow)}catch(e){}}function MA(a){for(var i=0;i<a.length;i++)MN(a[i])}function HI(p,n){try{var f=p[n];if(typeof f!=='function')return;p[n]=function(){var r=f.apply(this,arguments);MA(arguments);return r}}catch(e){}}HI(Node.prototype,'insertBefore');HI(Node.prototype,'replaceChild');HI(Element.prototype,'append');HI(Element.prototype,'prepend');HI(Element.prototype,'before');HI(Element.prototype,'after');HI(Element.prototype,'replaceWith');HI(Element.prototype,'replaceChildren');HI(Element.prototype,'insertAdjacentElement');HI(CharacterData.prototype,'before');HI(CharacterData.prototype,'after');HI(CharacterData.prototype,'replaceWith');HI(Document.prototype,'append');HI(Document.prototype,'prepend');HI(Document.prototype,'replaceChildren');HI(DocumentFragment.prototype,'append');HI(DocumentFragment.prototype,'prepend');HI(DocumentFragment.prototype,'replaceChildren');HI(Range.prototype,'insertNode');var N=Node.prototype.appendChild;Node.prototype.appendChild=function(child){try{if(child&&child.nodeType===1){var tag=child.tagName;if(tag==='LINK'&&child.rel==='preload'&&child.as==='script'&&(A(child.href)||EP(child.href))){var l=child;setTimeout(function(){try{if(typeof l.onload==='function')l.onload.call(l)}catch(e){}},0);return child}if(tag==='IMG'&&this.nodeType===1&&this.tagName==='A'&&this.target==='_blank'&&!this.isConnected){var ah=String(this.getAttribute('href')||this.href||'');if(ah.indexOf('http://')===0||ah.indexOf('https://')===0)this.removeAttribute('target')}if(tag==='DIV'){try{if(child.classList&&child.classList.contains('banner-inner'))child.classList.remove('banner-inner')}catch(e){}var cls=String(child.className||'');if(child.id==='ad-banner'){V(child,5)}else if(child.style.display==='none'&&C(cls)){SC(child)}else if(!child.style.display&&C(cls)){V(child,40)}}}}catch(e){}var r=N.apply(this,arguments);MN(child);return r};function SI(im){try{if(im.parentNode)im.parentNode.removeChild(im)}catch(e){}}function IS(u){try{if(!u)return true;var a=document.createElement('a');a.href=u;var h=String(a.hostname||'').toLowerCase();if(!h)return true;if(h===String(location.hostname||'').toLowerCase())return true;if(h==='clksz.com'||h.endsWith('.clksz.com'))return true;var D=['google.com','gstatic.com','googleapis.com','recaptcha.net','googletagmanager.com','google-analytics.com','cloudflare.com','cloudflareinsights.com','hcaptcha.com','jsdelivr.net','jquery.com','unpkg.com','bootstrapcdn.com','maxcdn.com','fontawesome.com','facebook.net','twitter.com','telegram.org','antiadblockcore.com','allvideoapp.com'];for(var i=0;i<D.length;i++){var d=D[i];if(h===d||h.endsWith('.'+d))return true}}catch(e){}return false}function RA(){try{var ss=document.getElementsByTagName('script');for(var i=ss.length-1;i>=0;i--){var el=ss[i],src=String(el.src||'');if(!src||el.integrity)continue;var ty=String(el.type||'').toLowerCase();if(ty&&ty!=='module'&&ty!=='text/javascript'&&ty!=='application/javascript'&&ty!=='application/x-javascript'&&ty!=='text/ecmascript'&&ty!=='application/ecmascript')continue;if(!IS(src)&&el.parentNode)el.parentNode.removeChild(el)}}catch(e){}}var AC=false;function HA(){if(!AC){RA();if(document.body){try{var as=document.getElementsByTagName('a');for(var j=as.length-1;j>=0;j--){var l=as[j],h2=String(l.getAttribute('href')||'');if(h2.indexOf('https://tryedesign.com/')===0||h2.indexOf('https://rvpaste.com')===0){var ai=l.querySelectorAll('img');for(var k=0;k<ai.length;k++)SI(ai[k]);if(l.parentNode)l.parentNode.removeChild(l)}}}catch(e){}try{var inn=document.getElementsByClassName('banner-inner');while(inn.length){var n=inn[0],ii=n.querySelectorAll('img');for(var m=0;m<ii.length;m++)SI(ii[m]);if(n.parentNode)n.parentNode.removeChild(n);else break}}catch(e){}}}try{var b=document.querySelector('.banner.banner-captcha');if(b){Q(b,'display','block');Q(b,'visibility','hidden');Q(b,'position','absolute');Q(b,'left','-9999px');Q(b,'top','0');Q(b,'height','30px');Q(b,'min-height','30px');if(!b.firstElementChild){var sp=document.createElement('span');sp.setAttribute('style','display:block;width:1px;height:1px');b.appendChild(sp)}}}catch(e){}}var GT=Document.prototype.getElementsByTagName;Document.prototype.getElementsByTagName=function(n){if(String(n).toLowerCase()==='img')HA();return GT.apply(this,arguments)};HA();function P(){try{HA();AC=true;var a=document.getElementById('ad-banner');if(a)V(a,5)}catch(e){}}document.addEventListener('DOMContentLoaded',P,true);try{var MO=new MutationObserver(function(){HA()});MO.observe(document,{childList:true,subtree:true})}catch(e){}})();")
 clocktab.com###fv_left-side
 clonesof.com,voxalike.com,chinagadgetsreviews.com,ingamenews.com,sheepesports.com,thepostmillennial.com##aside[aria-label="Advertisement"]
 closeload.com###clk_btn
@@ -125173,6 +125172,7 @@ zzzyk.com###Tinfo
 ||10cd.ru^
 ||10dc04504e.com^
 ||10desires.com^
+||10e7c46519.com^
 ||10eafd09d6.com^
 ||10eni3ogoo.com^
 ||10f08b9ab4.d033093f1f.com^
@@ -133802,6 +133802,7 @@ zzzyk.com###Tinfo
 ||5r2vbquv2rxllmcf4m.rest^
 ||5r4nr.n16mifeycup675knr5776.cyou^
 ||5r562.cn^
+||5rck1et31ojpne6v572tue4i86j8k964g.rest^
 ||5rgh87i44.zo5etlmx5mzx7wxcw.cyou^
 ||5ro76jxwweylgt18rm56qw.cfd^
 ||5rocks.io^
@@ -135098,6 +135099,7 @@ zzzyk.com###Tinfo
 ||6uliq2uive.com^
 ||6ulv19ce9.com^
 ||6uw4lcf0qu.com^
+||6uw7v7297jb1epo21mmixqee136xic.cfd^
 ||6uzxtlv.cn^
 ||6v2wkfw6pc.com^
 ||6v4.cn^
@@ -141427,6 +141429,7 @@ zzzyk.com###Tinfo
 ||aaakonta.pl^
 ||aaakr.abodemoney.com^
 ||aaalian.com^
+||aaalqvddyjrji.site^
 ||aaam.fr^
 ||aaan.xyz^
 ||aaapvu.cn^
@@ -141544,6 +141547,7 @@ zzzyk.com###Tinfo
 ||aaknmt.icu^
 ||aaktao.entel.cl^
 ||aakvewesiefbx.website^
+||aakxlwyilusen.online^
 ||aalbbh84.info^
 ||aalbgrdodi.com^
 ||aalborgdagblad.com^
@@ -155438,6 +155442,7 @@ zzzyk.com###Tinfo
 ||agnes.travelpro.ca^
 ||agnes.waz.de^
 ||agnesbco-jp.shop^
+||agnexpmkesrob.space^
 ||agnezanna.com^
 ||agngplsooascil.com^
 ||agnizedmeddles.store^
@@ -157660,6 +157665,7 @@ zzzyk.com###Tinfo
 ||aldieu.vortexlumin.shop^
 ||aldiie-store.corebush.com^
 ||aldik.com^
+||aldineisabel.com^
 ||aldionline.felofind.shop^
 ||aldionline.pelasearch.shop^
 ||aldionline.terdasearch.shop^
@@ -184767,6 +184773,7 @@ zzzyk.com###Tinfo
 ||bestblackhatforum.com/images/my_compas/
 ||bestblackhatforum.fr^
 ||bestbookie.xyz^
+||bestborder.biz^
 ||bestboundary.com^
 ||bestbut.com^$all
 ||bestbuy.7tiv.net^
@@ -193223,6 +193230,7 @@ zzzyk.com###Tinfo
 ||brysogsiv.uno^
 ||bryurent.eccocar.com^
 ||bryvani.shop^
+||bryvsfechnmtq.website^
 ||bryvvdtek.com^
 ||bryweb-whatsapp.com^
 ||bryweb-whatsapp.com^$doc
@@ -193626,6 +193634,7 @@ zzzyk.com###Tinfo
 ||btloader.com^
 ||btlohckkeiq.com^
 ||btlrerperqchl.site^
+||btlthmgpfuxch.site^
 ||btlzaneopgiie.site^
 ||btm.breakthroughmaths.co.uk^
 ||btm9uso7t.com^
@@ -194852,6 +194861,7 @@ zzzyk.com###Tinfo
 ||buyer.okiela.com^
 ||buyerelevate.com^
 ||buyeriqpro.com^
+||buyerlogy.com^
 ||buyerneedly.help^
 ||buyerparasitesurveying.com^
 ||buyerrack.com^
@@ -199851,6 +199861,7 @@ zzzyk.com###Tinfo
 ||casualdating1.com^
 ||casualdatingisreal.life^
 ||casualhappily.com^
+||casuallotus.com^
 ||casualphysics.com^
 ||casualproof.com^
 ||casualsbulwand.cyou^
@@ -208985,6 +208996,7 @@ zzzyk.com###Tinfo
 ||club-house.link^$doc
 ||club-img.douyucdn.cn^
 ||club.skilletsrestaurants.com^
+||clubbednuttylychnis.cfd^
 ||clubcollector.com^
 ||clubdetiroelpicarcho.com^
 ||clubdombyssus.qpon^
@@ -214230,6 +214242,7 @@ zzzyk.com###Tinfo
 ||continuenow.miami.edu^
 ||continuousformula.com^
 ||continuousowenspaniard.com^
+||contoidveniam.rest^
 ||contonuvolastore.goaserv.com^
 ||contortionist08.com^
 ||contoso-my.sharepoint.com^
@@ -216329,6 +216342,7 @@ zzzyk.com###Tinfo
 ||cpd.dignityhealth.org^
 ||cpddgcr.xyz^
 ||cpddwyuyd.com^
+||cpdntvdksgqzy.site^
 ||cpdoshaafwdzx.space^
 ||cpdqvdvmwlnyq.site^
 ||cpdsrv.de^
@@ -236943,6 +236957,7 @@ zzzyk.com###Tinfo
 ||directone.xyz^$all
 ||directory.cookieyes.com^
 ||directory.rottne.com^
+||directory88.com^
 ||directorydessert.com^
 ||directoryeditorweep.com^
 ||directoryexertion.com^
@@ -237072,6 +237087,7 @@ zzzyk.com###Tinfo
 ||disbandcither.help^
 ||disbarpensy.com^
 ||disbeliefplaysgiddiness.com^
+||disbendbimas.com^
 ||disbodyfashing.cfd^
 ||disbudswraths.com^
 ||disbursedhorsooeplayers.info^
@@ -241670,6 +241686,7 @@ zzzyk.com###Tinfo
 ||dsaaxf.com^
 ||dsab.digga.se^
 ||dsabva.com^
+||dsabwzqccwjwd.online^
 ||dsadas.hydp188.com^
 ||dsadghrthysdfadwr3sdffsdaghedsa2gf.xyz^
 ||dsads123a.is-best.net^
@@ -248532,6 +248549,7 @@ zzzyk.com###Tinfo
 ||efmjvchffbmar.online^
 ||efmurkagwzgyy.space^
 ||efmwfw.bellcosme.com^
+||efnekesejpgin.site^
 ||efngeka8czukzyb.ru^
 ||efnlidqjvyrjv.site^
 ||efoepfgcitoqe.online^
@@ -257661,6 +257679,7 @@ zzzyk.com###Tinfo
 ||eyfvliczepivh.website^
 ||eyfvotnpkdkxc.website^
 ||eyfygb.yourfirm.de^
+||eygabyvobdwty.space^
 ||eygzbrwnapgql.space^
 ||eyharae.com^
 ||eyhempsedinte.info^
@@ -260173,6 +260192,7 @@ zzzyk.com###Tinfo
 ||fbsecurity.co^
 ||fbsfqg.lets-slim.co.kr^
 ||fbsg.fayebsg.com^
+||fbsihasorkbje.online^
 ||fbskk.lavantcollective.com^
 ||fbss.easylifedaily.com^
 ||fbss.magiclifebd.com^
@@ -264561,6 +264581,7 @@ zzzyk.com###Tinfo
 ||flavourforgave.com^
 ||flavoursomewherefertilised.com^
 ||flavouscris.com^
+||flavousunring.click^
 ||flaw.cloud^
 ||flawedrelaxation.com^
 ||flawedsuck.pro^
@@ -280403,6 +280424,7 @@ zzzyk.com###Tinfo
 ||goyetteconnelly.bid^
 ||goyjjnlhfydpn.online^
 ||goylecalmy.com^
+||goynplljfeqfccxm3mjy2qm5xv9v2ib.rest^
 ||goyqtdyxqccab.online^
 ||gozdf.doctordutch.co^
 ||gozendata.com^
@@ -290039,6 +290061,7 @@ zzzyk.com###Tinfo
 ||gxvdzkmvwmgua.online^
 ||gxvf.cn^
 ||gxvlkzwimkiyb.site^
+||gxvrmdfknnvtl.space^
 ||gxwlzz.baiduspider1.cn^
 ||gxwvr.your-artifact.com^
 ||gxx4t.online^
@@ -290186,6 +290209,7 @@ zzzyk.com###Tinfo
 ||gyrebagpipe.com^
 ||gyrestregerg.com^
 ||gyretantrik.cfd^
+||gyrjbnlbhgnux.website^
 ||gyro-n.com^
 ||gyrocarkluck.com^
 ||gyronsamal.cyou^
@@ -291305,6 +291329,7 @@ zzzyk.com###Tinfo
 ||handy.starmobile.de^
 ||handyalloy.info^
 ||handyarchive.com^
+||handybonsai.com^
 ||handybottle.com^
 ||handycam.alicdn.com^
 ||handyfield.com^
@@ -296253,6 +296278,7 @@ zzzyk.com###Tinfo
 ||hlzn71bh261zzgrtx8vklvgp3q.cyou^
 ||hlzncxmu.icu^
 ||hlzyb.cn^
+||hlzywqrtajoib.online^
 ||hlzz3qt35ko683.rest^
 ||hlzzjtdghrvak.online^
 ||hm.baidu.cn^
@@ -298235,6 +298261,7 @@ zzzyk.com###Tinfo
 ||hpomp.pepperpong.com^
 ||hpowfhyhqgtvg.website^
 ||hpowixs.info^
+||hppawpuxphwff.website^
 ||hppfyrdeuangi.website^
 ||hpphhpph.com^
 ||hppkpoja.terepelmenyek.hu^
@@ -316911,6 +316938,7 @@ zzzyk.com###Tinfo
 ||jkyawbmrleaq.top^
 ||jkyevatqeajug.site^
 ||jkyfkgcnubacr.site^
+||jkyfuoakhrwmq.online^
 ||jkyybewqmnll.top^
 ||jkzakzazloavb.top^
 ||jkzakzazlojvz.top^
@@ -325970,6 +325998,7 @@ zzzyk.com###Tinfo
 ||kplsju.swimmy.es^
 ||kplusd.far.ru^
 ||kpmka.highereducationshopping.com^
+||kpmlyuzfwjvnu.space^
 ||kpmsziomojkuv.com^
 ||kpmvtyvwbnlva.space^
 ||kpmz4xr.bahiahotel.com^
@@ -326084,6 +326113,7 @@ zzzyk.com###Tinfo
 ||kqejazglxkwta.space^
 ||kqepbiifedpok.space^
 ||kqezisqnvieqr.site^
+||kqfcuuqkjcrzi.site^
 ||kqfkauld.trulyengaging.com^
 ||kqflgvrwqpzwue.com^
 ||kqftc.com^
@@ -326388,6 +326418,7 @@ zzzyk.com###Tinfo
 ||krqjfirm.com^
 ||krqole.xyz^
 ||krr894.top^
+||krrmfqpeaebek.space^
 ||krrtxbfbeey.top^
 ||krs1v2sl.com^
 ||krsccftmf.com^
@@ -326708,6 +326739,7 @@ zzzyk.com###Tinfo
 ||ktienld.top^
 ||ktimiyd.top^
 ||ktimmewz.com^
+||ktiojwzmu.in^
 ||ktiwcxvrwedt.com^
 ||ktjijjkqu.com^
 ||ktjtqehd.prograd.uk^
@@ -356511,6 +356543,7 @@ zzzyk.com###Tinfo
 ||masondown.com^
 ||masonerthoria.shop^
 ||masonplantsirresponsibility.com^
+||masonryschnellscamped.cfd^
 ||masonspair.cfd^
 ||masontotally.com^
 ||masoodsayedee.com^
@@ -356557,6 +356590,7 @@ zzzyk.com###Tinfo
 ||mastagesatrae.cfd^
 ||mastatic.yayoi-kk.co.jp^
 ||mastaxdefalk.com^
+||mastaxlludd.com^
 ||mastemmrlinessesabounded.info^
 ||master-push.com^
 ||master-push.net^
@@ -369764,6 +369798,7 @@ zzzyk.com###Tinfo
 ||mg0pfou5o.com^
 ||mg21.com/wp-content/uploads/ad/
 ||mg2connext.com^
+||mg2pevzr4.com^
 ||mg2z5bcv3q2pik.cyou^
 ||mg4376.cc^
 ||mg58.com^
@@ -369966,6 +370001,7 @@ zzzyk.com###Tinfo
 ||mh9qqwotr890.koelewijn.nl^
 ||mhaaconetwork.mhainc.com^
 ||mhaafduliizbe.site^
+||mhabnbajvgaic.site^
 ||mhabpggbogdps.site^
 ||mhacgp.samolet.ru^
 ||mhadsd.com^
@@ -376973,6 +377009,7 @@ zzzyk.com###Tinfo
 ||munshiwauks.space^
 ||munster-mode.de^
 ||munsterduke.com^
+||muntfairer.cyou^
 ||muntiglesia.com^
 ||muntinbeltmanunca.cyou^
 ||munvouch.cyou^
@@ -385434,6 +385471,7 @@ zzzyk.com###Tinfo
 ||nofreezingmac.work^
 ||nofsclothing.de^
 ||noftclykhdllg.space^
+||noftyyuduqjsh.site^
 ||nofvbfkeaisfc.online^
 ||nogerefron.info^
 ||nogff.top^
@@ -385911,6 +385949,7 @@ zzzyk.com###Tinfo
 ||nostalgicneed.com^
 ||nostocsfermery.life^
 ||nostormidentification.com^
+||nostrilbugbite.cyou^
 ||nostrilquarryprecursor.com^
 ||nostrilswallpaper.com^
 ||nostromedia.com^
@@ -387258,6 +387297,7 @@ zzzyk.com###Tinfo
 ||ntkuq.poradnikapteczny.com^
 ||ntlab.org^
 ||ntlcgevw-u.one^
+||ntlpwbwgetsie.space^
 ||ntlurfixeyzlf.vip^
 ||ntlxirvxwkcnk.space^
 ||ntlysearchingf.info^
@@ -390930,6 +390970,7 @@ zzzyk.com###Tinfo
 ||ofnxzxwfmblhg.online^
 ||ofoatiptoepernis.cfd^
 ||ofojho.timecenter.com.br^
+||ofolefgplvqlj.com^
 ||ofoltekbn.com^
 ||ofoockoo.com^
 ||ofooe.cn^
@@ -392156,6 +392197,7 @@ zzzyk.com###Tinfo
 ||oleanaonerous.cyou^
 ||oleariaalgenib.com^
 ||olebcnoveqtgn.site^
+||olebhcpbznogo.online^
 ||olechhxgjcngk.site^
 ||olecintri.com^
 ||olefinefraist.com^
@@ -397979,6 +398021,7 @@ zzzyk.com###Tinfo
 ||oyfnkle.cn^
 ||oyfsdpmhncobvj.com^
 ||oyfubcxsssvwo.online^
+||oygnbkpsfw.com^
 ||oygriuqguwqbi.website^
 ||oygsksyy.myradiooutlet.com^
 ||oyhnizdr4bxkz0.com^
@@ -399954,6 +399997,7 @@ zzzyk.com###Tinfo
 ||pangtues.xyz^
 ||pangu.cc^
 ||pangwealjama.com^
+||pangylmldrtia.website^
 ||pangzz.xyz^
 ||panhardware.com^
 ||panickycurtain.com^
@@ -409812,6 +409856,7 @@ zzzyk.com###Tinfo
 ||podcast.e.adobe.com^
 ||podcorn.com^
 ||podcxz.icu^
+||poddingooecial.com^
 ||poddon-moskva.ru^
 ||podefr.net^
 ||podefr2.net^
@@ -414309,7 +414354,6 @@ zzzyk.com###Tinfo
 ||projeanaliz.com^
 ||project-analytics.shiptiffin.app^
 ||project0.cc^
-||project1service.com^
 ||projecta-common-1258344701.file.myqcloud.com^
 ||projectagora.net^
 ||projectagora.s3.amazonaws.com^
@@ -415362,6 +415406,7 @@ zzzyk.com###Tinfo
 ||psidbv.cms-constructeur.fr^
 ||psidrurally.qpon^
 ||psifiufkcnuhd.site^
+||psigkobi.cfd^
 ||psijdbcwwnqqw.com^
 ||psiknzxzdbhiw.space^
 ||psikoofack.com^
@@ -416773,6 +416818,7 @@ zzzyk.com###Tinfo
 ||pumhpxdttyblz.site^
 ||pumiceousetynnmologise.info^
 ||pumicerernst.qpon^
+||pumicesboggingvower.cyou^
 ||pumjkngivq.com^
 ||pumjtpaqmxzpz.space^
 ||pumlike.in.th^
@@ -419937,6 +419983,7 @@ zzzyk.com###Tinfo
 ||qifacaisklop.com^
 ||qifake.com^
 ||qifbmk.rodinnebaleni.cz^
+||qificifvbprhy.site^
 ||qifjksdqwd.xyz^
 ||qifwbpoo.com^
 ||qifwxledejkod.online^
@@ -423973,6 +424020,7 @@ zzzyk.com###Tinfo
 ||racingfamilyvillage.com^
 ||racingorchestra.com^
 ||racistsmorrapeele.cyou^
+||racistsowsenreins.cfd^
 ||rack-media.com^
 ||rack.bauermedia.co.uk^
 ||rackedscurfcarrizo.cfd^
@@ -439317,6 +439365,7 @@ zzzyk.com###Tinfo
 ||salsacartel.com^
 ||salsadistune.digital^
 ||salsajeans.net^
+||salsedyaus.cfd^
 ||salseprudely.com^
 ||salshissed.com^
 ||salsifyua22.com^
@@ -461681,6 +461730,7 @@ zzzyk.com###Tinfo
 ||slibb.xyz^
 ||slibindy.top^
 ||slicedpickles.com^
+||slicedshut.click^
 ||slicesuction.com^
 ||slichtalbania.qpon^
 ||slicingajee.cyou^
@@ -461836,6 +461886,7 @@ zzzyk.com###Tinfo
 ||slobsgraftredely.cyou^
 ||slobsotidium.qpon^
 ||slodchessel.cyou^
+||slodjezail.com^
 ||sloeri.com^
 ||slog.sina.cn^
 ||slog.sina.com.cn^
@@ -498967,6 +499018,7 @@ zzzyk.com###Tinfo
 ||stun1.douyucdn.cn^
 ||stungeremian.cfd^
 ||stunkrins.com^
+||stunmyopia.click^
 ||stunnedlanced.com^
 ||stunning-lift.com^
 ||stunning-perception.pro^
@@ -502015,6 +502067,7 @@ zzzyk.com###Tinfo
 ||sxeimx.mydays.de^
 ||sxetpzonjqvzu.site^
 ||sxeythdkvmjyl.online^
+||sxfdwktliqxaj.site^
 ||sxflvy.stripme.com.br^
 ||sxfovviemdmcf.space^
 ||sxfwwsii.net^
@@ -502301,6 +502354,7 @@ zzzyk.com###Tinfo
 ||sygame.695157.com^$third-party
 ||syghlz.nijobs.com^
 ||sygmtz.com^
+||sygqew.click^
 ||sygrip.info^
 ||sygvwadaxjesn.space^
 ||syh-imp.cdnjtzy.com^
@@ -505921,6 +505975,7 @@ zzzyk.com###Tinfo
 ||taiteemozathou.com^
 ||taituranite.click^
 ||taiuxljddwh.com^
+||taiverscedes.com^
 ||taiverturena.com^
 ||taiwandaily.net/wp-content/uploads*_600x100.
 ||taiwannutrition.com/blog/wp-content/plugins/arscode-ninja-popups/
@@ -509578,6 +509633,7 @@ zzzyk.com###Tinfo
 ||templates.stroeerdigital.de/[PROD]_MobileExpandableStickyFooter.min.js
 ||templates.velpa.pl^
 ||templatesearch.org^$all
+||templecomic.com^
 ||templeswhisp.com^
 ||templetoons.com/api/ads/
 ||tempo-client-metric-prod.s3.amazonaws.com^
@@ -512138,6 +512194,7 @@ zzzyk.com###Tinfo
 ||throughthesumeme.com^
 ||throwcommercial.com^
 ||throwingsevens.co.uk^
+||thrownstone.net^
 ||throwormspestles.cyou^
 ||throxul.com^
 ||thrtamykpggls.space^
@@ -515062,6 +515119,7 @@ zzzyk.com###Tinfo
 ||toddlecausebeeper.com^
 ||toddvashleyfurniture.e.epiqnotification.com^
 ||toddydelayer.com^
+||toddygoingsalthing.cyou^
 ||todesk-log-upload.todesk.com^
 ||todesk-web.hl.cn^$all
 ||todesk-zh.cn^$all
@@ -526950,6 +527008,7 @@ zzzyk.com###Tinfo
 ||tsjt0k8wa.com^
 ||tsk4.com^
 ||tsk5.com^
+||tskcvuugbaasp.website^
 ||tskdfjksldk.sdhsgcj.com^
 ||tskdrhehwxvga.online^
 ||tskekbilbpxqq.website^
@@ -528164,6 +528223,7 @@ zzzyk.com###Tinfo
 ||turoduxuv.com^
 ||turpentineseminarconfer.com^
 ||turretsabluted.cfd^
+||turrettech.org^
 ||turrwarst.qpon^
 ||turtle-temper.site^
 ||turtle.contasemdia.pt^
@@ -528607,6 +528667,7 @@ zzzyk.com###Tinfo
 ||tweengirlsforum.pk^
 ||tweeseconable.website^
 ||tweetboard.com^
+||tweetbuddy.com^
 ||tweetbuzz.jp^
 ||tweetdeck.fr^
 ||tweetdeck.net.anwalt.de^
@@ -529763,6 +529824,7 @@ zzzyk.com###Tinfo
 ||u6zsr2xn1.com^
 ||u74xvzb6ob1z7ep.cfd^
 ||u756fvjp.cn^
+||u79gyrv4qbbffm.cfd^
 ||u7b4y3n7o6.2chwnproo94hqbwzyk.cfd^
 ||u7em6.xyz^
 ||u7em9v4hp.com^
@@ -533353,6 +533415,7 @@ zzzyk.com###Tinfo
 ||unfetedreleap.rest^
 ||unfhxszj.xyz^
 ||unfieryneutral.com^
+||unfileskate.com^
 ||unfina.com^
 ||unfinished-face.com^
 ||unfinished-plastic.pro^
@@ -534561,6 +534624,7 @@ zzzyk.com###Tinfo
 ||upbeat-original.com^
 ||upbeatbut.com^
 ||upbeatdualyahoo.com^
+||upbeatflag.com^
 ||upbeatmeadow.com^
 ||upbeatnature.com^
 ||upbeatpearl.com^
@@ -538402,6 +538466,7 @@ zzzyk.com###Tinfo
 ||vahmimb.com^
 ||vahqmyowjp.com^
 ||vahufapave.com^
+||vahuqtorhzqlg.online^
 ||vahwhnqhkkpts.site^
 ||vai.cafeblendsdobrasil.com^
 ||vai1hqegr2ou.ru^
@@ -546374,6 +546439,7 @@ zzzyk.com###Tinfo
 ||vvocm.com^
 ||vvoczokfayxwu.com^
 ||vvogrqq6r.com^
+||vvokbxkbecggd.online^
 ||vvolnzdglprvf.store^
 ||vvozhgxuksfkt.space^
 ||vvp.agzxj8990.com^
@@ -556304,6 +556370,7 @@ zzzyk.com###Tinfo
 ||wrsmnqmpopund.net^
 ||wrspolite2t0zsam0sci.weebly.com^
 ||wrsy5mdrj1.com^
+||wrteeinpgvafk.space^
 ||wrth.cn^
 ||wrtjojn.xyz^
 ||wrtm.walla.co.il^
@@ -556653,6 +556720,7 @@ zzzyk.com###Tinfo
 ||wtjtvkrwdyett.site^
 ||wtjxgdwbdtbqy.online^
 ||wtjylksatld.com^
+||wtjyqgqsazfxx.online^
 ||wtk.db.com^
 ||wtkfxoqolprv.com^
 ||wtkwvpmfylpqj.space^
@@ -562188,6 +562256,7 @@ zzzyk.com###Tinfo
 ||x9b05t5jsqje.com^
 ||x9cyu364.xyz^
 ||x9ert.p6uz6fjn6zvwyzkwk351l.cyou^
+||x9flmz1gp.com^
 ||x9flqeptn.com^
 ||x9fnzrtl4x8pynsf.com^
 ||x9gf13.0571zkfk.com^
@@ -564200,6 +564269,7 @@ zzzyk.com###Tinfo
 ||xketil.com^
 ||xkfigjh.cn^
 ||xkfogxtamlnn.com^
+||xkfrhal.com^
 ||xkfygwyqbecbr.online^
 ||xkgbbiqqekja.com^
 ||xkgjebxajbgom.online^
@@ -566312,6 +566382,7 @@ zzzyk.com###Tinfo
 ||xoiz.cn^
 ||xoiztkesgkbdh.site^
 ||xojepxhvvan.com^
+||xojobuamzujwc.space^
 ||xojysau.com^
 ||xojysau.lovable.app^
 ||xok948muj7lymojkgiew84ry1.cyou^
@@ -567050,6 +567121,7 @@ zzzyk.com###Tinfo
 ||xstt5.com/template/js/fx
 ||xstts.cc^
 ||xsu.cc^
+||xsudphgbafooj.site^
 ||xsuinfhoxpoz.com^
 ||xsuki*.pages.dev^$all
 ||xsupaskquomsb.space^
@@ -569513,6 +569585,7 @@ zzzyk.com###Tinfo
 ||yegdwwodmcpwe.space^
 ||yegegn.ecareerfa.jp^
 ||yegggracile.top^
+||yeggmendaphni.com^
 ||yeggmengashhaliers.info^
 ||yegitek.go-static.info^
 ||yegkjasgjsg.club^
@@ -573424,6 +573497,7 @@ zzzyk.com###Tinfo
 ||yxnitldzfbuun.space^
 ||yxnkrmzdmjwwt.site^
 ||yxonk5bcue.com^
+||yxooqkescgdyc.site^
 ||yxosmdbrmfepu.space^
 ||yxotplbeomsyt.space^
 ||yxoygmeyhpxnf.site^
@@ -574442,6 +574516,7 @@ zzzyk.com###Tinfo
 ||zasitzzpxecon.site^
 ||zasjf.xyz^
 ||zasjfget.xyz^
+||zasmlrkpstctb.website^
 ||zasnik.pl^
 ||zasqpmhvxuikt.space^
 ||zastag.com^
@@ -575884,6 +575959,7 @@ zzzyk.com###Tinfo
 ||zhaozecheng.cn^
 ||zhaozongqq.com^
 ||zhawhs.nantucketlooms.com^
+||zhbgipzrhkjgq.site^
 ||zhbhivvoid.com^
 ||zhbhxxlqjowla.website^
 ||zhbirfa.shop^
@@ -578350,6 +578426,7 @@ zzzyk.com###Tinfo
 ||zticbxigsdhau.space^
 ||ztidu.com^
 ||ztiggqitawltu.space^
+||ztikbatgfwfve.online^
 ||ztjal.info/wp-content/plugins/kill-adblock/
 ||ztjhvd.atlasformen.ch^
 ||ztjsi.millieloveslily.com^
